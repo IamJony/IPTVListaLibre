@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-11-28 22:13:33.417279
+  Fecha: 2026-11-29 22:15:20.415027
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -164,6 +164,13 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 Logo: https://i.imgur.com/GzI3RC4.png
 URL: https://liveingesta318.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
 Estado: FALLA
+---
+Nombre: A Nove TV
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png
+URL: https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
+Estado: FUNCIONA
 ---
 Nombre: A Punt (720p)
 Categoría: 🇪🇸 España
@@ -331,6 +338,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VgRCu2U.png
 URL: https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+Estado: FUNCIONA
+---
+Nombre: BurrianaTeVe (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/G3nIGHh.png
+URL: https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Cadena Elite (720p) [Not 24/7]
@@ -555,7 +569,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/CMMedia.svg/960px-CMMedia.svg.png
 URL: https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Comedy Central (Spain) (1080p)
 Categoría: 🇪🇸 España
@@ -870,7 +884,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a9hgTmM.png
 URL: https://secure3.todostreaming.es/live/imastv-livestream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Interalmeria TV (1080p)
 Categoría: 🇪🇸 España
@@ -1129,7 +1143,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/wPQVVtj.png
 URL: https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Onda 15 TV (224p)
 Categoría: 🇪🇸 España
@@ -1572,6 +1586,13 @@ Logo: https://i.imgur.com/0zCt8e4.png
 URL: https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Squirrel 2 (576p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/BDv4ubA.png
+URL: https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+Estado: FUNCIONA
+---
 Nombre: Squirrel (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1613,6 +1634,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/oGvsUH9.png
 URL: https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 Estado: FALLA
+---
+Nombre: TEF
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/WVVIDoA.png
+URL: https://tef.servertv.online:3268/live/teflive.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Tele 7 (720p)
 Categoría: 🇪🇸 España
@@ -1964,6 +1992,13 @@ Logo: https://i.imgur.com/6sUkVOd.png
 URL: http://ventdelnord.tv:8080/hls/directe.m3u8
 Estado: FALLA
 ---
+Nombre: Vinx TV (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/6EGV2eo.png
+URL: https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+Estado: FUNCIONA
+---
 Nombre: Vision 6 TV (720p)
 Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -2009,7 +2044,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 286
-  Funcionan: 161
-  Fallan: 125
+  Total de streams: 291
+  Funcionan: 163
+  Fallan: 128
 ==================================================

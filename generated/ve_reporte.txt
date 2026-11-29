@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - VE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-11-28 22:13:33.418642
+  Fecha: 2026-11-29 22:15:20.416194
 ==================================================
 
 Nombre: 123TV (480p)
@@ -58,7 +58,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QtCgtZq.jpg
 URL: https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Barinas TV (720p) [Not 24/7]
 Categoría: 🇻🇪 Venezuela
@@ -116,6 +116,13 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png
 URL: http://200.59.191.177:8000/play/a0la/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Conexion TV (1080p)
+Categoría: 🇻🇪 Venezuela
+User-Agent: Predeterminado
+Logo: https://intervenhosting.net/roku/conexiontv/conexiontv1.png
+URL: https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+Estado: FUNCIONA
+---
 Nombre: eSports Max TV (1080p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
@@ -149,7 +156,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jxCirrP.png
 URL: https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Guaro TV (720p)
 Categoría: 🇻🇪 Venezuela
@@ -277,12 +284,12 @@ Logo: https://i.imgur.com/TEr1U90.png
 URL: http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: Onza TV (720p)
+Nombre: Onza TV (1080p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/usrP6T2.png
-URL: https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
-Estado: FALLA
+URL: https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Oxigeno TV (360p) [Not 24/7]
 Categoría: 🇻🇪 Venezuela
@@ -366,7 +373,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png
 URL: https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TeleAragua (480p)
 Categoría: 🇻🇪 Venezuela
@@ -387,7 +394,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QtRNfaj.png
 URL: https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Telesur (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -571,17 +578,17 @@ Logo: https://i.imgur.com/VEYhkDq.png
 URL: http://200.59.191.177:8000/play/a0l6/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Wata Vision
+Nombre: Wata Vision (1080p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg
-URL: https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8
-Estado: FALLA
+URL: https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
+Estado: FUNCIONA
 ---
 
 ==================================================
   RESUMEN
-  Total de streams: 82
-  Funcionan: 48
-  Fallan: 34
+  Total de streams: 83
+  Funcionan: 51
+  Fallan: 32
 ==================================================

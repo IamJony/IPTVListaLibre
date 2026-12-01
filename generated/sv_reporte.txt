@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - SV
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-11-29 22:15:20.412627
+  Fecha: 2026-12-01 06:02:42.946702
 ==================================================
 
 Nombre: Agape TV (720p)
@@ -86,7 +86,7 @@ Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SJigdlY.jpeg
 URL: http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 65 (1080p) [Not 24/7]
 Categoría: 🇸🇻 El Salvador
@@ -100,7 +100,7 @@ Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5QKQ2E.png
 URL: https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El 15 TV (720p) [Not 24/7]
 Categoría: 🇸🇻 El Salvador
@@ -135,7 +135,7 @@ Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SrmI6nU.jpeg
 URL: https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Josue TV (1080p)
 Categoría: 🇸🇻 El Salvador
@@ -207,6 +207,13 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025
 URL: http://45.167.2.101:8000/play/a0pp/index.m3u8
 Estado: FALLA
 ---
+Nombre: TL+ (1080p)
+Categoría: 🇸🇻 El Salvador
+User-Agent: Predeterminado
+Logo: https://tlmas.elektamedia.com/assets/imgs/logo.png
+URL: https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+Estado: FUNCIONA
+---
 Nombre: Tribuna TV (720p) [Not 24/7]
 Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
@@ -273,7 +280,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 38
-  Funcionan: 15
-  Fallan: 23
+  Total de streams: 39
+  Funcionan: 13
+  Fallan: 26
 ==================================================

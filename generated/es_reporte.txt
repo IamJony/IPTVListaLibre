@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-11-29 22:15:20.415027
+  Fecha: 2026-12-01 06:02:42.950748
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -235,26 +235,12 @@ Logo: https://i.imgur.com/JB5QkAw.png
 URL: https://live.atlanticotelevision.com/hls/hi/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Atreseries (480p)
-Categoría: 🇪🇸 España
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png
-URL: https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd
-Estado: FALLA
----
-Nombre: Atreseries HD (1080p)
-Categoría: 🇪🇸 España
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png
-URL: https://ignac16.github.io/voxel-tv-streams/a3s.mpd
-Estado: FALLA
----
 Nombre: AXN (Spain) (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
 URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4238619703
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: AXN (Spain) HD (1080p)
 Categoría: 🇪🇸 España
@@ -429,7 +415,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0WrKIxm.png
 URL: https://secure5.todostreaming.es/live/division-alm.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Luz Television (720p)
 Categoría: 🇪🇸 España
@@ -513,7 +499,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ap4FmYb.png
 URL: https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Cancionero TV (360p)
 Categoría: 🇪🇸 España
@@ -884,7 +870,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a9hgTmM.png
 URL: https://secure3.todostreaming.es/live/imastv-livestream.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Interalmeria TV (1080p)
 Categoría: 🇪🇸 España
@@ -2044,7 +2030,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 291
+  Total de streams: 289
   Funcionan: 163
-  Fallan: 128
+  Fallan: 126
 ==================================================

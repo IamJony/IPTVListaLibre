@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - GT
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-01 06:02:42.947152
+  Fecha: 2026-12-02 13:14:26.790649
 ==================================================
 
 Nombre: Amigos TV Chiquimula (1080p)
@@ -79,7 +79,7 @@ Categoría: 🇬🇹 Guatemala
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/INKZvlN.png
 URL: https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 27 (1080p)
 Categoría: 🇬🇹 Guatemala
@@ -296,7 +296,7 @@ Categoría: 🇬🇹 Guatemala
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sknLXZI.jpeg
 URL: https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Peniel K&Y (480p)
 Categoría: 🇬🇹 Guatemala
@@ -382,13 +382,6 @@ Logo: https://i.imgur.com/HisGao7.png
 URL: https://cdn.streamhispanatv.net:3824/live/telemaxlive.m3u8
 Estado: FALLA
 ---
-Nombre: TN23 (720p)
-Categoría: 🇬🇹 Guatemala
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/UtZD3PA.png
-URL: https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8
-Estado: FALLA
----
 Nombre: Totovision
 Categoría: 🇬🇹 Guatemala
 User-Agent: Predeterminado
@@ -464,12 +457,12 @@ Categoría: 🇬🇹 Guatemala
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png
 URL: https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 
 ==================================================
   RESUMEN
-  Total de streams: 66
-  Funcionan: 33
-  Fallan: 33
+  Total de streams: 65
+  Funcionan: 30
+  Fallan: 35
 ==================================================

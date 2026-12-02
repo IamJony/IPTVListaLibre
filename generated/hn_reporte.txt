@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - HN
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-01 06:02:42.947557
+  Fecha: 2026-12-02 13:14:26.791047
 ==================================================
 
 Nombre: Alfa & Omega Vision (480p) [Not 24/7]
@@ -25,12 +25,12 @@ Logo: https://i.imgur.com/0jMM4TQ.png
 URL: https://video.misistemareseller.com/atvhonduras/atvhonduras/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: AZA TV HD (1080p)
+Nombre: AZA TV HD (1280p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Jytpy32.png
-URL: https://tv.webmedialive.com/azatvhn/live/playlist.m3u8
-Estado: FALLA
+URL: https://novacasthd.com/hls/azatvhn/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Azteca Honduras (720p)
 Categoría: 🇭🇳 Honduras
@@ -39,12 +39,12 @@ Logo: https://i.imgur.com/sxFh1dw.png
 URL: https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Buendia TV
+Nombre: Buendia TV (1080p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/m5hNyNE.png
-URL: https://servilive.com:3508/stream/play.m3u8
-Estado: FALLA
+URL: https://novacasthd.com/hls/buendiamundo/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Campus TV (480p) [Not 24/7]
 Categoría: 🇭🇳 Honduras
@@ -158,6 +158,13 @@ Logo: https://i.imgur.com/5fPsYTz.png
 URL: https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Emanuel TV (1080p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/I9ChVMD.png
+URL: https://live2.teve.pro/live/emanueltv/index.m3u8
+Estado: FALLA
+---
 Nombre: Girasol TV (1080i)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
@@ -165,11 +172,11 @@ Logo: https://i.imgur.com/2t7A2yg.png
 URL: https://s.emisoras.tv:8081/girasoltv/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Globo TV (Honduras)
+Nombre: Globo TV (Honduras) (1080p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/hxGvZ77.png
-URL: https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8
+URL: https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
 Estado: FALLA
 ---
 Nombre: Guayape TV
@@ -177,13 +184,6 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cteBdAJ.jpg
 URL: https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
-Estado: FALLA
----
-Nombre: HCH (720p)
-Categoría: 🇭🇳 Honduras
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/2CB5ezq.png
-URL: http://45.228.234.9:8000/play/a06t/index.m3u8
 Estado: FALLA
 ---
 Nombre: ICN Digital
@@ -289,7 +289,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png
 URL: https://media.streambrothers.com:19360/8036/8036.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Metro TV (Honduras) (720p)
 Categoría: 🇭🇳 Honduras
@@ -298,12 +298,33 @@ Logo: https://i.imgur.com/BqS8BHi.png
 URL: https://s.emisoras.tv:8081/metrotv/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Picosa TV (720p)
+Nombre: Multicable TV Las Vegas (1080p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
-Logo: https://i.imgur.com/AGFeu7r.png
-URL: http://45.167.2.101:8000/play/a0sd/index.m3u8
-Estado: FALLA
+Logo: https://i.imgur.com/QYo1eVF.png
+URL: https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
+Estado: FUNCIONA
+---
+Nombre: Multicable TV Morazan (1080p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/QYo1eVF.png
+URL: https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
+Estado: FUNCIONA
+---
+Nombre: Multicable TV Rio Lindo (1080p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/QYo1eVF.png
+URL: https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8
+Estado: FUNCIONA
+---
+Nombre: Multicable TV San Antonio (1080p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/QYo1eVF.png
+URL: https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Puringla TV
 Categoría: 🇭🇳 Honduras
@@ -450,7 +471,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/X5C1GzB.png
 URL: https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Television Metropolis 19.2 (1080p) [Not 24/7]
 Categoría: 🇭🇳 Honduras
@@ -522,6 +543,13 @@ Logo: https://i.imgur.com/GhzaYbK.png
 URL: https://live-utv.unah.edu.hn/web/salida.m3u8
 Estado: FALLA
 ---
+Nombre: Uncion TV (1080p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Amf1a0C.jpeg
+URL: https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
+Estado: FUNCIONA
+---
 Nombre: UNE TV (1080p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
@@ -546,7 +574,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 77
-  Funcionan: 42
-  Fallan: 35
+  Total de streams: 81
+  Funcionan: 49
+  Fallan: 32
 ==================================================

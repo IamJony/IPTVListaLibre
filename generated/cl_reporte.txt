@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CL
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-03 17:27:01.877675
+  Fecha: 2026-12-04 22:42:17.321725
 ==================================================
 
 Nombre: 13C (1080p)
@@ -212,7 +212,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png
 URL: http://15.204.246.24:8080/Canal13HD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 30 Loncomilla (720p)
 Categoría: 🇨🇱 Chile
@@ -282,7 +282,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/PRijvR0.png
 URL: http://15.204.246.24:8080/CHVHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Chiloe Red 25 (720p)
 Categoría: 🇨🇱 Chile
@@ -611,7 +611,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/AWdgMCC.png
 URL: https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: La Red (720p)
 Categoría: 🇨🇱 Chile
@@ -842,7 +842,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.m3u.cl/logo/409_Radio_Chiloe.png
 URL: https://videostream.chileservidores.com:8081/chiloe1/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Contemporanea Coihueco (720p)
 Categoría: 🇨🇱 Chile
@@ -1185,7 +1185,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8QbvXva.png
 URL: https://v2.tustreaming.cl/tnetv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TNT Sports (Chile) (480p)
 Categoría: 🇨🇱 Chile
@@ -1236,6 +1236,13 @@ Logo: https://i.imgur.com/PNKlJBj.png
 URL: https://v1.tustreaming.cl/tv5linares/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: TV Chile (1080p)
+Categoría: 🇨🇱 Chile
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/oYFto0V.png
+URL: https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: TV Senado (Chile) (360p)
 Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
@@ -1276,7 +1283,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3FKZHL4.png
 URL: http://15.204.246.24:8080/TVNHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TVO San Vicente (720p)
 Categoría: 🇨🇱 Chile
@@ -1414,7 +1421,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 201
-  Funcionan: 173
-  Fallan: 28
+  Total de streams: 202
+  Funcionan: 176
+  Fallan: 26
 ==================================================

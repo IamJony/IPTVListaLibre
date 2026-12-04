@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-03 17:27:01.881620
+  Fecha: 2026-12-04 22:42:17.325445
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -170,7 +170,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IDvpRNI.png
 URL: https://s5.mexside.net:1936/medios/medios/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 5 (Mexico) (1080p)
 Categoría: 🇲🇽 México
@@ -387,7 +387,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/aksM8pa.png
 URL: http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: De Pelicula Plus (1080p)
 Categoría: 🇲🇽 México
@@ -403,6 +403,13 @@ Logo: https://i.imgur.com/hywjKNo.jpg
 URL: https://video2.lhdserver.es/despiertatv/live.m3u8
 Estado: FALLA
 ---
+Nombre: Discovery Home & Health Latin America (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png
+URL: https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Discovery Home & Health Latin America South
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
@@ -415,14 +422,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png
 URL: http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Eclipse TV (720p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GiDD8xG.jpg
 URL: https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Chavo TV (720p)
 Categoría: 🇲🇽 México
@@ -459,18 +466,39 @@ Logo: https://i.imgur.com/D3dj4mv.png
 URL: https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: FOX
+Nombre: FOX (1080p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-URL: https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
-Estado: FALLA
+URL: http://186.33.57.100:8000/play/a1t9/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: FOX Central (1080p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 URL: http://181.78.106.127:5000/play/a009/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: FOX Central ElSalvador (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+URL: http://186.33.57.100:8000/play/a2po/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: FOX Central Guatemala (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+URL: http://186.33.57.100:8000/play/a2on/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: FOX Central Nicaragua (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+URL: http://186.33.57.100:8000/play/a2r5/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: GikTVMX (720p)
@@ -583,7 +611,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Lobo TV (720p)
 Categoría: 🇲🇽 México
@@ -814,14 +842,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/123P7dV.png
 URL: https://webprod.sipse.com.mx:8080/show/merida.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: SIPSE TVCUN 8.1 (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/uiTgClU.png
 URL: https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Sistema Michoacano de TV (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -1253,7 +1281,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 178
-  Funcionan: 98
-  Fallan: 80
+  Total de streams: 182
+  Funcionan: 108
+  Fallan: 74
 ==================================================

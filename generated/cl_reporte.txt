@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CL
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-04 22:42:17.321725
+  Fecha: 2026-12-05 22:27:23.170632
 ==================================================
 
 Nombre: 13C (1080p)
@@ -65,6 +65,13 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/hyxkJYV.png
 URL: https://v2.tustreaming.cl/enlacebpbtv/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: 24 Horas (Chile) (1080p)
+Categoría: 🇨🇱 Chile
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/CEE9zPe.png
+URL: http://186.33.57.100:8000/play/a2sy/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: ADA TV (720p)
@@ -212,14 +219,14 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png
 URL: http://15.204.246.24:8080/Canal13HD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 30 Loncomilla (720p)
 Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/dgUHqrQ.png
 URL: https://v1.tustreaming.cl/canal30loncomilla/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Chilote (720p)
 Categoría: 🇨🇱 Chile
@@ -282,7 +289,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/PRijvR0.png
 URL: http://15.204.246.24:8080/CHVHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Chiloe Red 25 (720p)
 Categoría: 🇨🇱 Chile
@@ -429,7 +436,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png
 URL: https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=IPTVgh26
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: EnerGeek FAN (720p) [Geo-blocked]
 Categoría: 🇨🇱 Chile
@@ -443,7 +450,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png
 URL: https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Enfoque Digital TV (1080p)
 Categoría: 🇨🇱 Chile
@@ -613,11 +620,11 @@ Logo: https://i.imgur.com/AWdgMCC.png
 URL: https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: La Red (720p)
+Nombre: La Red (1080p)
 Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nJOVM6e.png
-URL: https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
+URL: http://186.33.57.100:8000/play/a2sz/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Lila TV Pencahue (720p)
@@ -632,7 +639,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/YinMA8c.png
 URL: https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Marga Marga TV (720p)
 Categoría: 🇨🇱 Chile
@@ -702,7 +709,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cGNgvOD.png
 URL: https://vdochile.com:3194/live/mvqutymylive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: NCTV (1080p)
 Categoría: 🇨🇱 Chile
@@ -751,7 +758,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0ELjva6.png
 URL: https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: PalMundo FM (1080p)
 Categoría: 🇨🇱 Chile
@@ -1227,7 +1234,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/XuSeHBt.png
 URL: https://redirector.dps.live/hls/turno/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV5 Linares (720p)
 Categoría: 🇨🇱 Chile
@@ -1283,7 +1290,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3FKZHL4.png
 URL: http://15.204.246.24:8080/TVNHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TVO San Vicente (720p)
 Categoría: 🇨🇱 Chile
@@ -1421,7 +1428,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 202
-  Funcionan: 176
-  Fallan: 26
+  Total de streams: 203
+  Funcionan: 167
+  Fallan: 36
 ==================================================

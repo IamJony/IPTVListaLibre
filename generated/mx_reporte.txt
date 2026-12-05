@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-04 22:42:17.325445
+  Fecha: 2026-12-05 22:27:23.177099
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -408,7 +408,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Discovery_H%26H_Logo_2022.webp/960px-Discovery_H%26H_Logo_2022.webp.png
 URL: https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Discovery Home & Health Latin America South
 Categoría: 🇲🇽 México
@@ -499,6 +499,13 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 URL: http://186.33.57.100:8000/play/a2r5/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: FOX Central Pamana (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+URL: http://186.33.57.100:8000/play/a2oo/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: GikTVMX (720p)
@@ -611,7 +618,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Lobo TV (720p)
 Categoría: 🇲🇽 México
@@ -912,7 +919,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8MdUH69.jpeg
 URL: https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Tele Yucatan (1080p) [Geo-blocked]
 Categoría: 🇲🇽 México
@@ -1281,7 +1288,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 182
-  Funcionan: 108
-  Fallan: 74
+  Total de streams: 183
+  Funcionan: 106
+  Fallan: 77
 ==================================================

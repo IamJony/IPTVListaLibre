@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - AR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-05 22:27:23.169049
+  Fecha: 2026-12-06 22:28:03.810800
 ==================================================
 
 Nombre: 5tv (608p)
@@ -191,7 +191,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/bd2afET.png
 URL: https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 3 Pinamar
 Categoría: 🇦🇷 Argentina
@@ -492,7 +492,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HYuSqJy.png
 URL: https://streamconex.com:19360/villamaza/villamaza.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 99 Miramar
 Categoría: 🇦🇷 Argentina
@@ -527,7 +527,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://new.opencaster.com/uploads/logos/logo_306_1756336707.png
 URL: https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Santa Maria (360p)
 Categoría: 🇦🇷 Argentina
@@ -709,7 +709,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 URL: http://181.78.14.26:4000/play/a073/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Disney Jr. Latin America South (1080p)
 Categoría: 🇦🇷 Argentina
@@ -884,7 +884,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sfd87LX.png
 URL: https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Metro TV (Argentina) (720p)
 Categoría: 🇦🇷 Argentina
@@ -1045,7 +1045,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png
 URL: https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Yguazu TV (480p)
 Categoría: 🇦🇷 Argentina
@@ -1115,7 +1115,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/W2EUIL2.png
 URL: https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Sion TV (1080p)
 Categoría: 🇦🇷 Argentina
@@ -1150,7 +1150,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
 URL: http://45.171.64.30:6060/play/a04n/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: T5 Satelital
 Categoría: 🇦🇷 Argentina
@@ -1185,7 +1185,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HNcCX3h.png
 URL: http://200.115.120.1:8000/play/ca016/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Telefe Rosario (720p) [Geo-blocked]
 Categoría: 🇦🇷 Argentina
@@ -1422,6 +1422,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 202
-  Funcionan: 142
-  Fallan: 60
+  Funcionan: 137
+  Fallan: 65
 ==================================================

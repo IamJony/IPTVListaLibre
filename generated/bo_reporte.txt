@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - BO
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-05 22:27:23.170094
+  Fecha: 2026-12-06 22:28:03.811818
 ==================================================
 
 Nombre: Abya Yala TV (720p)
@@ -130,6 +130,13 @@ Logo: https://play-lh.googleusercontent.com/RJ49IeJve4VPALBXqrqJGeAYOEoLQIZZ4zWw
 URL: https://live.cineramatvbo.com/hls/stream.m3u8
 Estado: FALLA
 ---
+Nombre: Conectatel TV (720p)
+Categoría: 🇧🇴 Bolivia
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/eLf026p.jpeg
+URL: https://edge.enhdtv.com/conectatel/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Coral TV (720p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
@@ -163,6 +170,13 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png
 URL: https://master.tucableip.com/dmoda/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: DT Play (720p)
+Categoría: 🇧🇴 Bolivia
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/2nVIjho.png
+URL: https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: EL DEBER (1080p)
@@ -249,6 +263,13 @@ Logo: https://i.imgur.com/LnF0zWB.png
 URL: https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
 Estado: FUNCIONA
 ---
+Nombre: MegaTV Yacuiba (720p)
+Categoría: 🇧🇴 Bolivia
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/wAw2XJJ.png
+URL: https://edge.enhdtv.com/8220/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Palenque TV (576p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
@@ -331,7 +352,7 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/pwRhOHB.png
 URL: https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Universitaria San Andres (720p)
 Categoría: 🇧🇴 Bolivia
@@ -450,7 +471,7 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/JkCywl5.png
 URL: https://video01.brascast.com/juan6318/juan6318/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TELE 6 (1080p)
 Categoría: 🇧🇴 Bolivia
@@ -513,7 +534,7 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/nnsYJCq/IMG-20210731-094609.png
 URL: http://tv.istbolivia.com:1935/tvshow/tvshow/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Universitaria (720p)
 Categoría: 🇧🇴 Bolivia
@@ -623,7 +644,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 88
-  Funcionan: 61
-  Fallan: 27
+  Total de streams: 91
+  Funcionan: 63
+  Fallan: 28
 ==================================================

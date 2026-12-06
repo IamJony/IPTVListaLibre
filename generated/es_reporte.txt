@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-05 22:27:23.180617
+  Fecha: 2026-12-06 22:28:03.821175
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -37,7 +37,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/49ZENis.png
 URL: https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: 3CatInfo (1080p)
 Categoría: 🇪🇸 España
@@ -206,6 +206,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/pzJAYan.png
 URL: http://217.182.77.27/live/alcarriatv-livestream.m3u8
 Estado: FUNCIONA
+---
+Nombre: Almeria 24h TV (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/GFjWtrV.png
+URL: https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+Estado: FALLA
 ---
 Nombre: Anime Vision (1080p)
 Categoría: 🇪🇸 España
@@ -396,6 +403,13 @@ Logo: https://i.imgur.com/9RoBASf.png
 URL: http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
 Estado: FALLA
 ---
+Nombre: Canal Coin TV
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/3QPJIpa.png
+URL: https://canalcoin.garjim.es/hls/directo.m3u8
+Estado: FUNCIONA
+---
 Nombre: Canal Diocesano (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -408,6 +422,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0WrKIxm.png
 URL: https://secure5.todostreaming.es/live/division-alm.m3u8
+Estado: FALLA
+---
+Nombre: Canal Extremadura (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png
+URL: https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Canal Luz Television (720p)
@@ -844,6 +865,13 @@ Logo: https://i.imgur.com/56ZtCA1.png
 URL: https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Huelva Conecta TV
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://huelvaconecta.com/wp-content/uploads/2026/09/cropped-logoweb200x200.png
+URL: https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
+Estado: FALLA
+---
 Nombre: Imas TV (1080p) [Not 24/7]
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1031,7 +1059,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/RH1zLLs.png
 URL: https://streaming004.gestec-video.com/hls/MIJAS.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Mirame TV (1080p)
 Categoría: 🇪🇸 España
@@ -1101,7 +1129,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/mUrZz9O.png
 URL: https://cloudvideo.servers10.com:8081/8034/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Onda Algeciras (576p)
 Categoría: 🇪🇸 España
@@ -1327,12 +1355,19 @@ Logo: https://i.imgur.com/rrCJyza.png
 URL: https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
 Estado: FALLA
 ---
+Nombre: Sal Television
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/7ewYJ4Y.jpg
+URL: https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: Sevilla FC TV (360p) [Not 24/7]
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yujGVbm.png
 URL: https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Sol Musica (720p)
 Categoría: 🇪🇸 España
@@ -1530,6 +1565,13 @@ Logo: https://i.imgur.com/NuYwGok.png
 URL: https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 Estado: FALLA
 ---
+Nombre: Torrevision
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/3Kb01OO.png
+URL: https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: Trailers UK (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1542,6 +1584,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png
 URL: https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: Tuya La Janda Television (720p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://tuyatv.com/wp-content/uploads/2023/11/Tuya-TV-La-Janda-en-directo-Online-1-400x225.png
+URL: https://nimble.tuyapro.es/app/tv/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: TV3 (Spain) (1080p) [Geo-blocked]
@@ -1813,7 +1862,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 258
-  Funcionan: 167
-  Fallan: 91
+  Total de streams: 265
+  Funcionan: 169
+  Fallan: 96
 ==================================================

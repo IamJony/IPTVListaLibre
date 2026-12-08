@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-06 22:28:03.821175
+  Fecha: 2026-12-08 04:35:24.016217
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -100,7 +100,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/WQP3el2.png
 URL: https://9laloma.tv/live.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: 12tv (1080p)
 Categoría: 🇪🇸 España
@@ -191,6 +191,20 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3YeTu0n.png
 URL: https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
+Estado: FUNCIONA
+---
+Nombre: Afortunadas TV (720p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/geVZYUA.png
+URL: https://cloudvideo.servers10.com:8081/8108/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Ahora TV (Spain)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/pJjzVb2.png
+URL: https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Alacanti TV (576p) [Not 24/7]
@@ -305,6 +319,13 @@ Logo: https://i.imgur.com/ktasO33.png
 URL: https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
 Estado: FALLA
 ---
+Nombre: Beteve (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png
+URL: https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
+Estado: FUNCIONA
+---
 Nombre: Boing (Spain)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -354,12 +375,19 @@ Logo: https://i.imgur.com/t3O3O9M.png
 URL: https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Canal 4 Tenerife
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Egymir4.png
+URL: https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8
+Estado: FUNCIONA
+---
 Nombre: Canal 7 TeleValencia (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ILfXDRs.png
 URL: https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 10 Emporda (360p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -485,6 +513,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/A3JscwS.png
 URL: https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: Canal Taronja Anoia (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/RP8VcqZ.png
+URL: https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Canal Taronja Comarques Centrals (1080p) [Not 24/7]
@@ -632,6 +667,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png
 URL: https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
+Estado: FUNCIONA
+---
+Nombre: Dejate de Historias TV
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Vortgm7.png
+URL: https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Diez TV Las Villas (1080p)
@@ -830,6 +872,13 @@ Logo: https://i.imgur.com/eaLIJzK.png
 URL: https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Goierri Irrati Telebista
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/AHOYcAq.png
+URL: https://streaming.gitb.eus/hls/z.m3u8
+Estado: FUNCIONA
+---
 Nombre: Guada TV (720p) [Not 24/7]
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -892,13 +941,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/KLPSnAT.png
 URL: https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 Estado: FUNCIONA
----
-Nombre: KinoKazka (1080p)
-Categoría: 🇪🇸 España
-User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-Logo: https://i.imgur.com/y6SWpsX.png
-URL: http://stream.mcquack.net/167/index.m3u8
-Estado: FALLA
 ---
 Nombre: La 1 (1080p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -1059,7 +1101,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/RH1zLLs.png
 URL: https://streaming004.gestec-video.com/hls/MIJAS.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Mirame TV (1080p)
 Categoría: 🇪🇸 España
@@ -1185,6 +1227,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LQB6G3s.jpg
 URL: https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+Estado: FUNCIONA
+---
+Nombre: Popular TV Cantabria
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/amgBFmH.png
+URL: https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Popular TV Murcia (1080p) [Not 24/7]
@@ -1425,6 +1474,13 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960
 URL: https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 Estado: FALLA
 ---
+Nombre: Tac12 (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/XHOVbSu.png
+URL: https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: Taroteame (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1493,6 +1549,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png
 URL: https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
+Estado: FUNCIONA
+---
+Nombre: Telemino (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/8hWehAQ.png
+URL: https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Teleonuba (1080p)
@@ -1614,6 +1677,13 @@ Logo: https://i.imgur.com/NqjFVHp.png
 URL: https://valldeuxo.gestec-video.com/hls/lavall.m3u8
 Estado: FUNCIONA
 ---
+Nombre: TV Almassora (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/syeJXGh.png
+URL: https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: TV BRICS Spanish (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1633,6 +1703,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yfiK1Vp.png
 URL: http://ventdelnord.tv:8080/girona/directe.m3u8
+Estado: FALLA
+---
+Nombre: TV Hellin (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://televisionhellin.com/wp-content/uploads/2021/08/logotipo-tvhellinonline.png
+URL: https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8
 Estado: FALLA
 ---
 Nombre: TV L'Hospitalet (1080p)
@@ -1862,7 +1939,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 265
-  Funcionan: 169
-  Fallan: 96
+  Total de streams: 276
+  Funcionan: 179
+  Fallan: 97
 ==================================================

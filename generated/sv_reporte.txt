@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - SV
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-06 22:28:03.816708
+  Fecha: 2026-12-08 04:35:24.011865
 ==================================================
 
 Nombre: Agape TV (720p)
@@ -39,11 +39,18 @@ Logo: https://i.imgur.com/mdfiWG9.png
 URL: https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Canal 10 (El Salvador) (720p)
+Nombre: Canal 6 (El Salvador) (576p)
+Categoría: 🇸🇻 El Salvador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/M4muPLK.png
+URL: http://186.33.57.100:8000/play/a1x9/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Canal 10 (El Salvador) (1080p)
 Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/y2ppMnY.png
-URL: https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+URL: http://186.33.57.100:8000/play/a1xa/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Canal 11 TuTV (349p)
@@ -86,7 +93,7 @@ Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5QKQ2E.png
 URL: https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El 15 TV (720p) [Not 24/7]
 Categoría: 🇸🇻 El Salvador
@@ -121,7 +128,7 @@ Categoría: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SrmI6nU.jpeg
 URL: https://2nbyj587d53k-hls-live.5centscdn.com/09/25b94ec89b2aa708c3c4ad0014b09845.sdp/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Josue TV (1080p)
 Categoría: 🇸🇻 El Salvador
@@ -259,7 +266,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 36
-  Funcionan: 17
-  Fallan: 19
+  Total de streams: 37
+  Funcionan: 16
+  Fallan: 21
 ==================================================

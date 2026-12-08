@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - AR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-06 22:28:03.810800
+  Fecha: 2026-12-08 04:35:24.006180
 ==================================================
 
 Nombre: 5tv (608p)
@@ -142,7 +142,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TOlncyp.png
 URL: https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 2 Mar del Plata (720p)
 Categoría: 🇦🇷 Argentina
@@ -233,7 +233,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/MsCnwRA.png
 URL: https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 4 Teleaire
 Categoría: 🇦🇷 Argentina
@@ -492,7 +492,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HYuSqJy.png
 URL: https://streamconex.com:19360/villamaza/villamaza.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 99 Miramar
 Categoría: 🇦🇷 Argentina
@@ -527,7 +527,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://new.opencaster.com/uploads/logos/logo_306_1756336707.png
 URL: https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal Santa Maria (360p)
 Categoría: 🇦🇷 Argentina
@@ -660,7 +660,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
 URL: http://15.204.246.24:8080/DisneyHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Disney Channel Latin America Center (1080p)
 Categoría: 🇦🇷 Argentina
@@ -716,7 +716,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 URL: http://45.185.163.75:8000/play/a016/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Disney Jr. Latin America South HD (1080p)
 Categoría: 🇦🇷 Argentina
@@ -737,7 +737,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png
 URL: http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Gourmet South (1080p)
 Categoría: 🇦🇷 Argentina
@@ -751,7 +751,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cJHP7bU.png
 URL: http://15.204.246.24:8080/elnueveHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Siete (1080p)
 Categoría: 🇦🇷 Argentina
@@ -870,7 +870,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QIGSf4L.png
 URL: https://edge.enhdtv.com/litustv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Mas FM (720p)
 Categoría: 🇦🇷 Argentina
@@ -1045,7 +1045,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://radioup.com.ar/wp-content/uploads/2025/06/logo-radioup-footer.png
 URL: https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Radio Yguazu TV (480p)
 Categoría: 🇦🇷 Argentina
@@ -1115,7 +1115,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/W2EUIL2.png
 URL: https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Sion TV (1080p)
 Categoría: 🇦🇷 Argentina
@@ -1150,7 +1150,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
 URL: http://45.171.64.30:6060/play/a04n/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: T5 Satelital
 Categoría: 🇦🇷 Argentina
@@ -1304,7 +1304,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/CRmY4Oi.png
 URL: https://ca.centaurychile.com:2443/hls/mediospublicos.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Solidaria (576p)
 Categoría: 🇦🇷 Argentina
@@ -1422,6 +1422,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 202
-  Funcionan: 137
-  Fallan: 65
+  Funcionan: 140
+  Fallan: 62
 ==================================================

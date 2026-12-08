@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - EC
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-06 22:28:03.816239
+  Fecha: 2026-12-08 04:35:24.011415
 ==================================================
 
 Nombre: America Estereo Guayaquil (360p)
@@ -137,6 +137,13 @@ Logo: https://i.imgur.com/nDRVsIc.png
 URL: https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 Estado: FUNCIONA
 ---
+Nombre: El Canal del Futbol (576p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Wj5ZaJw.png
+URL: http://186.33.57.100:8000/play/a2bk/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: El Sol Network TV (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -219,7 +226,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/19FN4Lp.png
 URL: https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: La Perla Radio TV (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -245,7 +252,7 @@ Estado: FUNCIONA
 Nombre: Magica Tv (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
-Logo: https://i.imgur.com/h4FQuIz.jpg
+Logo: https://magicatv.com/magicatv-logo-512.png
 URL: https://magicatv.4pu.com/hls/stream.m3u8
 Estado: FUNCIONA
 ---
@@ -275,7 +282,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ez1NxwJ.jpg
 URL: http://200.7.219.221:8088/live/livetv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Mario Pinto TV (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -387,7 +394,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/mpcIbrH.jpg
 URL: http://190.107.232.9:8082/livestream/stream.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Radio Impacto 2 (288p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -401,7 +408,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a97MaV2.png
 URL: https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Red TVE Ventanas (432p)
 Categoría: 🇪🇨 Ecuador
@@ -569,14 +576,14 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/294FDCB.png
 URL: https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Wuan+
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/pJNx1za.png
 URL: https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Zaracay TV (1080p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -588,7 +595,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 83
-  Funcionan: 44
+  Total de streams: 84
+  Funcionan: 45
   Fallan: 39
 ==================================================

@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-09 01:26:16.128637
+  Fecha: 2026-12-10 05:55:08.023787
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -128,14 +128,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/kaUhEQy.png
 URL: https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: B15 Zacatecas (1080p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/kaUhEQy.png
 URL: https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: BAMOS TV (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -205,7 +205,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/H34quHQ.png
 URL: https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 13 Bajio (720p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -429,7 +429,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GiDD8xG.jpg
 URL: https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El Chavo TV (720p)
 Categoría: 🇲🇽 México
@@ -919,7 +919,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8MdUH69.jpeg
 URL: https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Tele Yucatan (1080p) [Geo-blocked]
 Categoría: 🇲🇽 México
@@ -1269,7 +1269,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LbZkdca.png
 URL: https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: XHZHZ-TDT (720p)
 Categoría: 🇲🇽 México
@@ -1289,6 +1289,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 183
-  Funcionan: 110
-  Fallan: 73
+  Funcionan: 106
+  Fallan: 77
 ==================================================

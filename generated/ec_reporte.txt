@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - EC
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-10 05:55:08.022249
+  Fecha: 2026-12-11 07:46:29.382731
 ==================================================
 
 Nombre: America Estereo Guayaquil (360p)
@@ -60,19 +60,19 @@ Logo: https://i.imgur.com/LMoIpU2.jpg
 URL: https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Capricho TV (720p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/eUoj9bG.png
-URL: https://video.compuwebecuador.com:3783/live/caprichotvlive.m3u8
-Estado: FALLA
----
 Nombre: Ciracu TV (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/mkf2TJ6.png
 URL: https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
-Estado: FUNCIONA
+Estado: FALLA
+---
+Nombre: Curiquingue TV (1080p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/oukGx28.png
+URL: https://live.teve.pro/live/oscar-martinez/index.m3u8
+Estado: FALLA
 ---
 Nombre: Duende Tv (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -109,13 +109,6 @@ Logo: https://i.imgur.com/hj6EYwe.png
 URL: https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 Estado: FUNCIONA
 ---
-Nombre: EcuaMundo Radio TV (720p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/EMe5oWn.jpg
-URL: https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8
-Estado: FALLA
----
 Nombre: Ecuavisa (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -142,6 +135,13 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Wj5ZaJw.png
 URL: http://186.33.57.100:8000/play/a2bk/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: El Sol Network TV
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/TIH3zlP.png
+URL: https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 Estado: FUNCIONA
 ---
 Nombre: FM Mundo (1080p)
@@ -177,14 +177,14 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/koMQZNX.png
 URL: https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: IeanJesus Ecuador (720p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TyckDSV.png
 URL: https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Infinita TV (1080p)
 Categoría: 🇪🇨 Ecuador
@@ -235,6 +235,13 @@ Logo: https://magicatv.com/magicatv-logo-512.png
 URL: https://magicatv.4pu.com/hls/stream.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Majestad Television (720p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/d1GWRnm.png
+URL: https://revo2.discovr.now/majestadtv.m3u8
+Estado: FUNCIONA
+---
 Nombre: MakroDigital Television (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -270,11 +277,25 @@ Logo: https://i.imgur.com/rlFAtnO.jpeg
 URL: http://181.119.97.124:8080/play/a00w/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Mel Radio TV (720p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/uu8Clh2.png
+URL: https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
+Estado: FUNCIONA
+---
 Nombre: Metropoli Medios TV (720p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yID5T2S.jpg
 URL: https://eu1.servers10.com:8081/8214/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Milenium Tvi (1080p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/5aj9LXp.jpeg
+URL: https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Multicanal Catamayo (720p) [Not 24/7]
@@ -298,13 +319,6 @@ Logo: https://i.imgur.com/4r2Ycju.png
 URL: https://cloudvideo.servers10.com:8081/8118/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Ondas Quevedenas TV (720p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/K9pW0LA.jpeg
-URL: https://stmv6.voxtvhd.com.br/radiosuprema/radiosuprema/playlist.m3u8
-Estado: FALLA
----
 Nombre: Oromar TV (720p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -318,13 +332,6 @@ User-Agent: Predeterminado
 Logo: https://oromartv.com/images/OTV400.png
 URL: https://stream.oromar.tv/hls/camriva/index.m3u8
 Estado: FUNCIONA
----
-Nombre: Pantalla Clasica EC (512p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/mhbERF9.jpg
-URL: https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
-Estado: FALLA
 ---
 Nombre: Planeta Channel [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -340,11 +347,25 @@ Logo: https://i.imgur.com/TZqOINg.png
 URL: https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 Estado: FALLA
 ---
+Nombre: Punto Rojo Radio (1080p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/x98pulH.png
+URL: https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: Puruwa TV (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/CYldC2R.png
 URL: https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: Radio Alegria 98.5 FM
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/N00aS3x.png
+URL: https://video.compuwebecuador.com:3844/stream/play.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Radio Bonita 106.7 (720p)
@@ -368,20 +389,6 @@ Logo: https://i.imgur.com/mpcIbrH.jpg
 URL: http://190.107.232.9:8082/livestream/stream.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Radio Impacto 2 (288p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/YvK1hm7.png
-URL: https://panel.streamingtv-mediacp.online:1936/jawepvrvyz/jawepvrvyz/playlist.m3u8
-Estado: FALLA
----
-Nombre: Radio Monumental TV (720p) [Not 24/7]
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/a97MaV2.png
-URL: https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
-Estado: FUNCIONA
----
 Nombre: Radio Online EC (720p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -394,7 +401,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GPoIN7H.png
 URL: https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Red TVE Ventanas (432p)
 Categoría: 🇪🇨 Ecuador
@@ -437,6 +444,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/HWHeqWY.png
 URL: https://live.obslivestream.com/sonoondatv/index.m3u8
 Estado: FUNCIONA
+---
+Nombre: Sonovision (614p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/W5eOKif.png
+URL: https://tv.miasonovision.ec/sonovision/index.m3u8
+Estado: FALLA
 ---
 Nombre: Studio + TV (1080p)
 Categoría: 🇪🇨 Ecuador
@@ -515,6 +529,13 @@ Logo: https://i.imgur.com/9d02qUU.jpeg
 URL: http://45.187.0.19:9090/tvusa/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: UCSG TV (1080p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/ligysaM.jpg
+URL: https://webcato.laouy.win/canal/index.m3u8
+Estado: FALLA
+---
 Nombre: UEBI TV Online (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -536,12 +557,19 @@ Logo: https://i.imgur.com/HQGBqGU.png
 URL: http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 Estado: FALLA
 ---
+Nombre: UTV (Ecuador) (1080p) [Geo-blocked]
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/KcdrOFh.jpg
+URL: https://streaming.utn.edu.ec/hls/canal1.m3u8
+Estado: FALLA
+---
 Nombre: Vos y TV (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/294FDCB.png
 URL: https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Wuan+
 Categoría: 🇪🇨 Ecuador
@@ -560,7 +588,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 79
+  Total de streams: 83
   Funcionan: 62
-  Fallan: 17
+  Fallan: 21
 ==================================================

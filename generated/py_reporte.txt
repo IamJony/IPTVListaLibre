@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - PY
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-11 07:46:29.384893
+  Fecha: 2026-12-12 07:49:18.476416
 ==================================================
 
 Nombre: 4Dmas Noticias TV (1080p) [Not 24/7]
@@ -142,7 +142,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0RypDUY.png
 URL: https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Educanal (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -205,7 +205,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/CaA7l86.png
 URL: https://www.desde-paraguay.com/mega.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: MiTV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -261,21 +261,21 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/u9umNKp.jpeg
 URL: https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Occidental TV
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8IRBA9h.png
 URL: https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Oviedo TV
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/6OlfgSQ.png
 URL: https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Paraguay TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -289,7 +289,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yd9Dw2G.png
 URL: http://45.170.130.224:8000/play/a032/index.m3u8?hls
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Popu TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -345,7 +345,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sd9iOIh.png
 URL: https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Red Digital (1080p) [Not 24/7]
 Categoría: 🇵🇾 Paraguay
@@ -401,7 +401,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ltJQvZd.png
 URL: http://45.170.130.224:8000/play/a036/index.m3u8?hls
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telefuturo (Paraguay) (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -443,7 +443,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8Jl0h8F.jpeg
 URL: http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Canindeyu (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -464,7 +464,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/No9YzNC.png
 URL: https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: UniRadio TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -478,7 +478,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/XwmUbfp.png
 URL: https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Villa Elisa Radio TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -491,6 +491,6 @@ Estado: FALLA
 ==================================================
   RESUMEN
   Total de streams: 69
-  Funcionan: 35
-  Fallan: 34
+  Funcionan: 32
+  Fallan: 37
 ==================================================

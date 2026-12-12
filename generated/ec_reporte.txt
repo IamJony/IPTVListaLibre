@@ -1,44 +1,9 @@
 ==================================================
   REPORTE DE CANALES IPTV - EC
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-11 07:46:29.382731
+  Fecha: 2026-12-12 07:49:18.473539
 ==================================================
 
-Nombre: America Estereo Guayaquil (360p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/gUqKymM.png
-URL: https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: America Estereo Ibarra (720p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/gUqKymM.png
-URL: https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: America Estereo Quito (1080p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/gUqKymM.png
-URL: https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: America Estereo Tulcan (614p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/gUqKymM.png
-URL: https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: Antena Uno Radiovideo (360p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/PCN6iZJ.png
-URL: https://tvdatta.com:3578/live/antenaunolive.m3u8
-Estado: FUNCIONA
----
 Nombre: Asomavision (614p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -144,13 +109,6 @@ Logo: https://i.imgur.com/TIH3zlP.png
 URL: https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 Estado: FUNCIONA
 ---
-Nombre: FM Mundo (1080p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/1nNnYQO.png
-URL: https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
-Estado: FUNCIONA
----
 Nombre: Gamavision (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -163,7 +121,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1vlZA6O.png
 URL: https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: GM7 Digital [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -177,7 +135,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/koMQZNX.png
 URL: https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: IeanJesus Ecuador (720p)
 Categoría: 🇪🇨 Ecuador
@@ -199,13 +157,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/2WirGqb.png
 URL: https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8
 Estado: FALLA
----
-Nombre: La Nueva Radio TV 97.7 (1080p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/19FN4Lp.png
-URL: https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
-Estado: FUNCIONA
 ---
 Nombre: La Perla Radio TV (720p) [Not 24/7]
 Categoría: 🇪🇨 Ecuador
@@ -347,13 +298,6 @@ Logo: https://i.imgur.com/TZqOINg.png
 URL: https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 Estado: FALLA
 ---
-Nombre: Punto Rojo Radio (1080p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/x98pulH.png
-URL: https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
-Estado: FUNCIONA
----
 Nombre: Puruwa TV (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
@@ -368,25 +312,11 @@ Logo: https://i.imgur.com/N00aS3x.png
 URL: https://video.compuwebecuador.com:3844/stream/play.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Radio Bonita 106.7 (720p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/IvZtqyz.png
-URL: https://cloudvideo.servers10.com:8081/8154/index.m3u8
-Estado: FUNCIONA
----
 Nombre: Radio Cuenca Estereo (720p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/qZzSOeU.png
 URL: https://eu1.servers10.com:8081/8074/index.m3u8
-Estado: FUNCIONA
----
-Nombre: Radio Fantastica 98.9 FM (1080p)
-Categoría: 🇪🇨 Ecuador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/mpcIbrH.jpg
-URL: http://190.107.232.9:8082/livestream/stream.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Radio Online EC (720p)
@@ -588,7 +518,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 83
-  Funcionan: 62
+  Total de streams: 73
+  Funcionan: 52
   Fallan: 21
 ==================================================

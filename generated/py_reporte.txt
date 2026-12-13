@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - PY
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-12 07:49:18.476416
+  Fecha: 2026-12-13 06:04:18.406447
 ==================================================
 
 Nombre: 4Dmas Noticias TV (1080p) [Not 24/7]
@@ -135,21 +135,14 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/KOuxdMD.png
 URL: https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: E40 (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0RypDUY.png
 URL: https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
-Estado: FALLA
----
-Nombre: Educanal (1080p)
-Categoría: 🇵🇾 Paraguay
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/857OkFf.png
-URL: http://190.128.214.97:64333/play/a011/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Farra Play (576p)
 Categoría: 🇵🇾 Paraguay
@@ -190,8 +183,8 @@ Nombre: Latele (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Qcf6Qev.png
-URL: http://190.128.214.97:64333/play/a03i/index.m3u8
-Estado: FALLA
+URL: https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion
+Estado: FUNCIONA
 ---
 Nombre: Los Angeles TV Radio
 Categoría: 🇵🇾 Paraguay
@@ -207,19 +200,19 @@ Logo: https://i.imgur.com/CaA7l86.png
 URL: https://www.desde-paraguay.com/mega.m3u8
 Estado: FUNCIONA
 ---
-Nombre: MiTV (1080p)
+Nombre: MiTV (720p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sgrEt9z.png
-URL: http://190.128.214.97:64333/play/a02w/index.m3u8
+URL: https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 Estado: FALLA
 ---
 Nombre: Monumental TV (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/kEcOYML.png
-URL: http://190.128.214.97:64333/play/a046/index.m3u8
-Estado: FALLA
+URL: https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
+Estado: FUNCIONA
 ---
 Nombre: Nande Portetepe TV
 Categoría: 🇵🇾 Paraguay
@@ -233,13 +226,13 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VFxuBdL.jpg
 URL: https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8?admin=tvaccion
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Nanduti (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/AsuVsLa.png
-URL: http://190.128.214.97:64333/play/a02d/index.m3u8
+URL: https://nanduti.b-cdn.net/Source.m3u8
 Estado: FALLA
 ---
 Nombre: Next HD (480p)
@@ -261,7 +254,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/u9umNKp.jpeg
 URL: https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Occidental TV
 Categoría: 🇵🇾 Paraguay
@@ -289,7 +282,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yd9Dw2G.png
 URL: http://45.170.130.224:8000/play/a032/index.m3u8?hls
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Popu TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -298,12 +291,12 @@ Logo: https://i.imgur.com/UqCogyZ.png
 URL: http://190.108.83.69:8000/play/a070/index.m3u8
 Estado: FALLA
 ---
-Nombre: Productiva TV (1080p)
+Nombre: Productiva TV (720p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/KXHK7UP.png
-URL: http://190.128.214.97:64333/play/a04i/index.m3u8
-Estado: FALLA
+URL: https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion
+Estado: FUNCIONA
 ---
 Nombre: Radio Colmenar 92.5 FM
 Categoría: 🇵🇾 Paraguay
@@ -352,7 +345,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3jj0MQP.jpg
 URL: https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Red Interior TV
 Categoría: 🇵🇾 Paraguay
@@ -365,7 +358,7 @@ Nombre: Regional TV Yaguaron (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/iL5JnSy.jpeg
-URL: http://190.128.214.97:64333/play/a05o/index.m3u8
+URL: https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 Estado: FALLA
 ---
 Nombre: Republica TV (720p)
@@ -401,7 +394,7 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ltJQvZd.png
 URL: http://45.170.130.224:8000/play/a036/index.m3u8?hls
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Telefuturo (Paraguay) (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -431,19 +424,19 @@ Logo: https://i.imgur.com/oMML5Ue.png
 URL: http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
 Estado: FUNCIONA
 ---
-Nombre: TV Aire (1080p)
+Nombre: TV Aire
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/7gHFKPZ.png
-URL: http://190.128.214.97:64333/play/a05y/index.m3u8
-Estado: FALLA
+URL: https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
+Estado: FUNCIONA
 ---
 Nombre: TV Camara (Paraguay) (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8Jl0h8F.jpeg
 URL: http://45.170.130.224:8000/play/a03x/index.m3u8?hls
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Canindeyu (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -464,21 +457,21 @@ Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/No9YzNC.png
 URL: https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: UniRadio TV (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Co3YrU0.png
 URL: https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Venus Media (1080p)
 Categoría: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/XwmUbfp.png
 URL: https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Villa Elisa Radio TV (1080p)
 Categoría: 🇵🇾 Paraguay
@@ -490,7 +483,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 69
-  Funcionan: 32
-  Fallan: 37
+  Total de streams: 68
+  Funcionan: 45
+  Fallan: 23
 ==================================================

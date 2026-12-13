@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - VE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-12 07:49:18.478736
+  Fecha: 2026-12-13 06:04:18.408542
 ==================================================
 
 Nombre: 123TV (480p)
@@ -23,7 +23,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg
 URL: https://stream.aguacatetv.com:3949/hybrid/play.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Alcance TV (Venezuela) (720p)
 Categoría: 🇻🇪 Venezuela
@@ -289,7 +289,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU
 URL: https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Oasis Television (720p) [Not 24/7]
 Categoría: 🇻🇪 Venezuela
@@ -303,6 +303,13 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/usrP6T2.png
 URL: https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Optiradio FM (480i) [Not 24/7]
+Categoría: 🇻🇪 Venezuela
+User-Agent: Predeterminado
+Logo: https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png
+URL: https://cdn.kift.live/live/optiradiotv/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Oxigeno TV (360p) [Not 24/7]
@@ -338,7 +345,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png
 URL: https://vcp.myplaytv.com/promar/promar/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Reforma TV (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -366,7 +373,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jOroeJZ.png
 URL: https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: SportsMax News (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -408,7 +415,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QtRNfaj.png
 URL: https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Teleguarico (1280p)
 Categoría: 🇻🇪 Venezuela
@@ -609,7 +616,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 86
-  Funcionan: 61
-  Fallan: 25
+  Total de streams: 87
+  Funcionan: 59
+  Fallan: 28
 ==================================================

@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - AR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-12 07:49:18.468182
+  Fecha: 2026-12-13 06:04:18.400733
 ==================================================
 
 Nombre: 5tv (608p)
@@ -67,19 +67,12 @@ Logo: https://i.imgur.com/xFgJawa.png
 URL: https://stream1.sersat.com/hls/argentinisima.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Aunar (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/BfaCaZF.png
-URL: http://190.128.214.97:64333/play/a057/index.m3u8
-Estado: FALLA
----
 Nombre: Azahares Radiovisual Multimedia (720p)
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g1BFoSs.png
 URL: https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bayres TV (720p)
 Categoría: 🇦🇷 Argentina
@@ -135,7 +128,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/q5NPdK2/canal2-logo.png
 URL: https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 2 Gualeguay (1080p)
 Categoría: 🇦🇷 Argentina
@@ -156,7 +149,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/YqTNXDf.png
 URL: https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 2 NexTV Rafaela (720p)
 Categoría: 🇦🇷 Argentina
@@ -221,12 +214,12 @@ Logo: https://i.imgur.com/qB6I274.png
 URL: https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Canal 4 Posadas (1080p)
+Nombre: Canal 4 Posadas (576p)
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/tElJr3e.png
-URL: http://190.128.214.97:64333/play/a06l/index.m3u8
-Estado: FALLA
+URL: https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Canal 4 San Juan (576p)
 Categoría: 🇦🇷 Argentina
@@ -394,14 +387,14 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/b93YC0V.jpeg
 URL: https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 12 Web
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VYcTRbd.png
 URL: https://nd106.republicaservers.com:4433/c7827.mp4
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 13 Jujuy (720p)
 Categoría: 🇦🇷 Argentina
@@ -436,7 +429,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Am7yMXg.png
 URL: https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 22 (1080p)
 Categoría: 🇦🇷 Argentina
@@ -527,7 +520,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://new.opencaster.com/uploads/logos/logo_306_1756336707.png
 URL: https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal Santa Maria (360p)
 Categoría: 🇦🇷 Argentina
@@ -562,7 +555,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/7dl4yQY.jpeg
 URL: https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Catamarca TV (720p)
 Categoría: 🇦🇷 Argentina
@@ -604,6 +597,13 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/oL8SMTL.png
 URL: https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: CNM Noticias (720p)
+Categoría: 🇦🇷 Argentina
+User-Agent: Predeterminado
+Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png
+URL: https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Correa Radiovision (720p)
@@ -660,7 +660,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
 URL: http://15.204.246.24:8080/DisneyHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Disney Channel Latin America Center (1080p)
 Categoría: 🇦🇷 Argentina
@@ -702,7 +702,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 URL: http://190.14.10.19:16000/play/a02d/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Disney Jr. Latin America North HD (1080p)
 Categoría: 🇦🇷 Argentina
@@ -737,7 +737,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png
 URL: http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Gourmet South (1080p)
 Categoría: 🇦🇷 Argentina
@@ -751,7 +751,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cJHP7bU.png
 URL: http://15.204.246.24:8080/elnueveHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Siete (1080p)
 Categoría: 🇦🇷 Argentina
@@ -911,7 +911,7 @@ Nombre: MusicTop (1080p)
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://cdn.mitvstatic.com/channels/ar_musictop_m.png
-URL: http://190.128.214.97:64333/play/a06o/index.m3u8
+URL: https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 Estado: FALLA
 ---
 Nombre: Neo TV (Argentina)
@@ -947,7 +947,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jTX2vp0.png
 URL: https://ntvcanal7.com.ar:81/dash/stream.mpd
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Pakapaka (1080p)
 Categoría: 🇦🇷 Argentina
@@ -1038,7 +1038,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HXBLozl.png
 URL: https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio UP (1080p)
 Categoría: 🇦🇷 Argentina
@@ -1061,19 +1061,12 @@ Logo: https://i.ibb.co/NNyDWsz/download-8.png
 URL: http://204.199.3.2/.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Rock & Pop (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://fmrockandpop.com/images/ryp/R&P_Logo_web_207x112px.png
-URL: http://190.128.214.97:64333/play/a032/index.m3u8
-Estado: FALLA
----
 Nombre: RTN (Argentina) (720p) [Not 24/7]
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8xqYg4C.png
 URL: https://media.neuquen.gov.ar/rtn/television/media.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: San Luis +
 Categoría: 🇦🇷 Argentina
@@ -1229,13 +1222,6 @@ Logo: https://i.imgur.com/79sTxtP.png
 URL: https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: Television Publica (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/XGrkzN3.png
-URL: http://190.128.214.97:64333/play/a008/index.m3u8
-Estado: FALLA
----
 Nombre: Telpin TV Canal 2 HD (1080p)
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
@@ -1297,7 +1283,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/4dUvFqa.png
 URL: https://nd106.republicaservers.com/hls/c8094/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Publica Marcos Paz (720p)
 Categoría: 🇦🇷 Argentina
@@ -1332,7 +1318,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png
 URL: http://45.170.130.224:8000/play/a020/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Unife TV (720p)
 Categoría: 🇦🇷 Argentina
@@ -1421,7 +1407,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 202
-  Funcionan: 138
-  Fallan: 64
+  Total de streams: 200
+  Funcionan: 137
+  Fallan: 63
 ==================================================

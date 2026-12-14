@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CL
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-13 06:04:18.401906
+  Fecha: 2026-12-14 05:51:56.785546
 ==================================================
 
 Nombre: 13C (1080p)
@@ -16,7 +16,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/utI1tJV.png
 URL: https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: 13 Festival (1080p)
 Categoría: 🇨🇱 Chile
@@ -429,7 +429,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/OJ3omla.jpeg
 URL: https://v1.tustreaming.cl/emociontv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: En Linea Maule (720p)
 Categoría: 🇨🇱 Chile
@@ -478,7 +478,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/YAADx7P.png
 URL: https://v4.tustreaming.cl/limachemovil/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Estacion TV (720p)
 Categoría: 🇨🇱 Chile
@@ -597,7 +597,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/90luGab.png
 URL: https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: La Melinkana TV (720p)
 Categoría: 🇨🇱 Chile
@@ -632,6 +632,13 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nJOVM6e.png
 URL: http://186.33.57.100:8000/play/a2sz/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: LibelulaChile TV (720p)
+Categoría: 🇨🇱 Chile
+User-Agent: Predeterminado
+Logo: https://libelulachile.cl/logoTV.png
+URL: https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Lila TV Pencahue (720p)
@@ -751,7 +758,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/2emMRvf.jpeg
 URL: https://v4.tustreaming.cl/retroplaytv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Opinionsur (720p)
 Categoría: 🇨🇱 Chile
@@ -1059,7 +1066,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/z94YCpH.png
 URL: https://v4.tustreaming.cl/sannicolastv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Santa Maria Television (720p) [Not 24/7]
 Categoría: 🇨🇱 Chile
@@ -1178,7 +1185,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nDWW4m7.png
 URL: https://v4.tustreaming.cl/tendenciastv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Tevex (1080p)
 Categoría: 🇨🇱 Chile
@@ -1332,7 +1339,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/BdZGS66.png
 URL: https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: UCV TV (720p)
 Categoría: 🇨🇱 Chile
@@ -1435,7 +1442,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 204
-  Funcionan: 168
-  Fallan: 36
+  Total de streams: 205
+  Funcionan: 175
+  Fallan: 30
 ==================================================

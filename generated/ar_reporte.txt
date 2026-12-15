@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - AR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-14 05:51:56.784245
+  Fecha: 2026-12-15 12:10:51.038754
 ==================================================
 
 Nombre: 5tv (608p)
@@ -72,7 +72,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g1BFoSs.png
 URL: https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Bayres TV (720p)
 Categoría: 🇦🇷 Argentina
@@ -184,7 +184,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/bd2afET.png
 URL: https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 3 Pinamar
 Categoría: 🇦🇷 Argentina
@@ -380,7 +380,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1pXrcdO.jpg
 URL: https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 12 Venado Tuerto (1080i)
 Categoría: 🇦🇷 Argentina
@@ -478,7 +478,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/I93ypGY.png
 URL: https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 79 Villa Maza
 Categoría: 🇦🇷 Argentina
@@ -618,7 +618,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/7PBkvRp.png
 URL: https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Cosmos Tv
 Categoría: 🇦🇷 Argentina
@@ -814,7 +814,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png
 URL: https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Fox Sports (1080p)
 Categoría: 🇦🇷 Argentina
@@ -870,7 +870,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QIGSf4L.png
 URL: https://edge.enhdtv.com/litustv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Mas FM (720p)
 Categoría: 🇦🇷 Argentina
@@ -933,7 +933,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IhJ0BjF.png
 URL: http://45.226.205.96:48000/play/a09p/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: NG Federal (720p)
 Categoría: 🇦🇷 Argentina
@@ -1145,12 +1145,19 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/96
 URL: http://45.171.64.30:6060/play/a04n/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Space Brazil (720p)
+Categoría: 🇦🇷 Argentina
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
+URL: https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: T5 Satelital
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ZcD0rUP.png
 URL: https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telecinco (240p)
 Categoría: 🇦🇷 Argentina
@@ -1178,7 +1185,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HNcCX3h.png
 URL: http://200.115.120.1:8000/play/ca016/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telefe Rosario (720p) [Geo-blocked]
 Categoría: 🇦🇷 Argentina
@@ -1407,7 +1414,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 200
-  Funcionan: 142
-  Fallan: 58
+  Total de streams: 201
+  Funcionan: 139
+  Fallan: 62
 ==================================================

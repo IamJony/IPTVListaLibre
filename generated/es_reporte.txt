@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-14 05:51:56.790911
+  Fecha: 2026-12-15 12:10:51.044834
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -53,11 +53,25 @@ Logo: https://i.imgur.com/rnzMR9R.png
 URL: https://especial7tv.gestec-video.com/hls/regional.m3u8
 Estado: FUNCIONA
 ---
+Nombre: 7TV Bahia
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/rnzMR9R.png
+URL: https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+Estado: FUNCIONA
+---
 Nombre: 7TV Cordoba
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/rnzMR9R.png
 URL: https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+Estado: FUNCIONA
+---
+Nombre: 7TV Costa Noroeste
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/rnzMR9R.png
+URL: https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
 Estado: FUNCIONA
 ---
 Nombre: 7TV Jaen
@@ -88,11 +102,25 @@ Logo: https://i.imgur.com/rnzMR9R.png
 URL: https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
 Estado: FUNCIONA
 ---
+Nombre: 7TV Sierra
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/rnzMR9R.png
+URL: https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
+Estado: FUNCIONA
+---
 Nombre: 8 La Marina TV (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/BTJvvBK.png
 URL: https://streaming005.gestec-video.com/hls/canal24.m3u8
+Estado: FUNCIONA
+---
+Nombre: 8 TV Cadiz (1080p) [Not 24/7]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/WGh5ULv.png
+URL: https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: 9 la Loma TV (1080p) [Geo-blocked]
@@ -387,7 +415,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/t3O3O9M.png
 URL: https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 4 Tenerife
 Categoría: 🇪🇸 España
@@ -464,7 +492,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0WrKIxm.png
 URL: https://secure5.todostreaming.es/live/division-alm.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal Extremadura (1080p)
 Categoría: 🇪🇸 España
@@ -492,13 +520,6 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SN9kFKh.png
 URL: https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: Canal Sierra de Cadiz (1080p) [Not 24/7]
-Categoría: 🇪🇸 España
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/94rn7pb.png
-URL: https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Canal Sur 2 (720p)
@@ -725,6 +746,13 @@ Logo: https://i.imgur.com/frKCBTN.png
 URL: https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
 Estado: FUNCIONA
 ---
+Nombre: El Confidencial TV (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+Logo: https://i.imgur.com/W2Qqz2F.png
+URL: https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
+Estado: FALLA
+---
 Nombre: El Mueble (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -732,11 +760,18 @@ Logo: https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599
 URL: https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
 Estado: FUNCIONA
 ---
-Nombre: El Toro TV (720p)
+Nombre: El Pais TV (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/JzAzsft.png
+URL: https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
+Estado: FALLA
+---
+Nombre: El Toro TV (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png
-URL: https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+URL: https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Elche 7 TV (576p)
@@ -942,12 +977,12 @@ Logo: https://i.imgur.com/KLPSnAT.png
 URL: https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 Estado: FUNCIONA
 ---
-Nombre: La 1 (1080p) [Geo-blocked]
+Nombre: La 1 (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/MxJNPHsn/La-1.png
-URL: https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-Estado: FALLA
+URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+Estado: FUNCIONA
 ---
 Nombre: La 1 Canarias (720p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -1187,6 +1222,13 @@ Logo: https://i.imgur.com/mNuv3OL.png
 URL: https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=
 Estado: FALLA
 ---
+Nombre: Pequeradio (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/BNqZwxS.png
+URL: https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
+Estado: FUNCIONA
+---
 Nombre: Piera TV (720p) [Not 24/7]
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1206,7 +1248,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LQB6G3s.jpg
 URL: https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Popular TV Cantabria
 Categoría: 🇪🇸 España
@@ -1339,6 +1381,13 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/5pMo7dL.png
 URL: http://88.212.15.50/live/real_madrid_tv/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Real Madrid TV English HD (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/5pMo7dL.png
+URL: https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Ribera TV (576p)
@@ -1614,12 +1663,12 @@ Logo: https://i.imgur.com/RwZ1hCN.png
 URL: https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Trece (Spain) (576p)
+Nombre: Trece (Spain) (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png
-URL: https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8
-Estado: FUNCIONA
+URL: https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+Estado: FALLA
 ---
 Nombre: Tuya La Janda Television (720p)
 Categoría: 🇪🇸 España
@@ -1911,7 +1960,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 272
-  Funcionan: 186
-  Fallan: 86
+  Total de streams: 279
+  Funcionan: 194
+  Fallan: 85
 ==================================================

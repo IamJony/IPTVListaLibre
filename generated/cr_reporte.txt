@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-14 05:51:56.786647
+  Fecha: 2026-12-15 12:10:51.040913
 ==================================================
 
 Nombre: 88 Stereo (720p) [Not 24/7]
@@ -16,7 +16,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/EBtgnxR.png
 URL: https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: ¡OPA! (720p)
 Categoría: 🇨🇷 Costa Rica
@@ -44,14 +44,14 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a/BRb8AVL.png
 URL: https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 1 (Costa Rica) (720p) [Not 24/7]
 Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png
 URL: https://vid.canal1cr.com:3424/multi_live/play_720.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 2 (Costa Rica) (720p) [Not 24/7]
 Categoría: 🇨🇷 Costa Rica
@@ -233,7 +233,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ti5Fg5D.png
 URL: https://latamvdo.com:3626/hybrid/play.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Limon TV (1080p) [Not 24/7]
 Categoría: 🇨🇷 Costa Rica
@@ -247,7 +247,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://lossantostv.com/logolstv.png
 URL: https://tiquiciatv.com/hls/lstv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Luz Naciente TV
 Categoría: 🇨🇷 Costa Rica
@@ -317,7 +317,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/obTnd32.png
 URL: http://tiquiciatv.com:1935/stv/web/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: SOY Plancha TV (720p)
 Categoría: 🇨🇷 Costa Rica
@@ -359,7 +359,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/5Rc8mA5.png
 URL: https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telered Television (576p) [Geo-blocked]
 Categoría: 🇨🇷 Costa Rica
@@ -394,7 +394,7 @@ Categoría: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/7HbISMV.png
 URL: http://tv.ticosmedia.com:1935/TVSUR/TVSUR/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Sur Canal 14 (1080p)
 Categoría: 🇨🇷 Costa Rica
@@ -470,6 +470,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 66
-  Funcionan: 45
-  Fallan: 21
+  Funcionan: 47
+  Fallan: 19
 ==================================================

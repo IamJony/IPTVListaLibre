@@ -2,7 +2,7 @@
   REPORTE DE CANALES DE CINE
   Fuente: world_ip_tv
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-15 12:10:51.046265
+  Fecha: 2026-12-16 07:27:07.624978
 ==================================================
 
 Nombre: AMC Series Latin America (1080p)
@@ -68,6 +68,13 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.sv
 URL: https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Space Brazil (720p)
+Categoría: 🎬 Cine
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
+URL: https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: Studio Universal Latin America Brazil (720p)
 Categoría: 🎬 Cine
 User-Agent: Predeterminado
@@ -75,11 +82,18 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2
 URL: http://187.102.210.46/universo/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: TNT Latin America Brazil (720p) [Geo-blocked]
+Nombre: TNT Latin America Brazil (720p)
 Categoría: 🎬 Cine
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
-URL: http://15.204.246.24:8080/TNTHD/index.m3u8
+URL: https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: TNT Series Latin America Brazil (720p)
+Categoría: 🎬 Cine
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png
+URL: https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Star Channel (Chile) (720p)
@@ -141,7 +155,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 19
-  Funcionan: 19
+  Total de streams: 21
+  Funcionan: 21
   Fallan: 0
 ==================================================

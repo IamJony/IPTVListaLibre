@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CO
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-16 07:27:07.619020
+  Fecha: 2026-12-16 22:44:59.563562
 ==================================================
 
 Nombre: ANC Television (720p)
@@ -65,7 +65,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/I0eGYI0.png
 URL: https://movil.ejeserver.com/live/visiondorada.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Cablenoticias (1080p)
 Categoría: 🇨🇴 Colombia
@@ -100,7 +100,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/6lAA8lL.png
 URL: http://181.78.21.38:8000/play/a0df/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 8 TV+ (720p)
 Categoría: 🇨🇴 Colombia
@@ -128,7 +128,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/9BwZyhM.jpg
 URL: https://canal.mediaserver.com.co/live/telemorisco.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal Calima TV (720p)
 Categoría: 🇨🇴 Colombia
@@ -149,7 +149,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cNv1MPs.jpeg
 URL: https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Cine Dios
 Categoría: 🇨🇴 Colombia
@@ -380,7 +380,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://cdn.colombia.com/canales/enlace-television-3301.jpg
 URL: http://181.78.12.119:16123/play/ch33/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Eureka (1080p) [Geo-blocked]
 Categoría: 🇨🇴 Colombia
@@ -604,7 +604,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TCv5NqN.png
 URL: http://181.78.12.119:16123/play/ch15/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: RCN HD2 (1080p)
 Categoría: 🇨🇴 Colombia
@@ -688,7 +688,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Pk8zzTL.jpeg
 URL: https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Star Channel (Colombia) (1080p)
 Categoría: 🇨🇴 Colombia
@@ -849,7 +849,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/vPwiJTw.png
 URL: https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Trece (Colombia) (1080p)
 Categoría: 🇨🇴 Colombia
@@ -884,7 +884,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ONkLzdn.jpg
 URL: https://server.asilivehd.com/live/tvipiale.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Rivera [Not 24/7]
 Categoría: 🇨🇴 Colombia
@@ -960,6 +960,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 136
-  Funcionan: 102
-  Fallan: 34
+  Funcionan: 101
+  Fallan: 35
 ==================================================

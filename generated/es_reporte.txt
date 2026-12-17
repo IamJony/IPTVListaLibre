@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-16 22:44:59.570489
+  Fecha: 2026-12-17 19:55:28.671582
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -86,7 +86,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/rnzMR9R.png
 URL: https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: 7TV Malaga
 Categoría: 🇪🇸 España
@@ -135,7 +135,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VSTgXsh.png
 URL: https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: 24 Horas (Spain) (720p)
 Categoría: 🇪🇸 España
@@ -163,7 +163,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/DyvK28q.png
 URL: https://streaming.28kanala.eus/hls/z.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: 101tv Antequera (720p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -291,6 +291,13 @@ Logo: https://i.imgur.com/JB5QkAw.png
 URL: https://live.atlanticotelevision.com/hls/hi/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Atreseries Internacional (1080i)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png
+URL: http://45.5.117.57:8999/play/a0gk/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: AXN CEE
 Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -387,7 +394,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3yeGDTP.png
 URL: https://cloudvideo.servers10.com:8081/8004/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 3 TV Biar (480p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -961,7 +968,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a9hgTmM.png
 URL: https://secure3.todostreaming.es/live/imastv-livestream.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Interalmeria TV (1080p)
 Categoría: 🇪🇸 España
@@ -1633,7 +1640,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://www.tenerifeplus.tv/assets/logo/tfplus.svg
 URL: https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Tito TV (720p)
 Categoría: 🇪🇸 España
@@ -1960,7 +1967,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 279
-  Funcionan: 194
+  Total de streams: 280
+  Funcionan: 195
   Fallan: 85
 ==================================================

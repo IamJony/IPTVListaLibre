@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - DO
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-17 19:55:28.666867
+  Fecha: 2026-12-18 19:59:55.456307
 ==================================================
 
 Nombre: A7 TV (720p) [Not 24/7]
@@ -39,13 +39,6 @@ Logo: https://i.imgur.com/dyJyuXc.png
 URL: https://stream.haislin.com/ahoratv/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: AION TV (1080p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/DBvm7YS.png
-URL: https://edge.essastream.com/aiontelevision/playlist.m3u8
-Estado: FALLA
----
 Nombre: Alcarrizos TV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -65,7 +58,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/KWvVLhc.png
 URL: https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Ame 47 (576p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -74,40 +67,40 @@ Logo: https://i.imgur.com/MUEbjeP.png
 URL: https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Antena 7 (480p)
+Nombre: Antena 7 (576p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/zKWFgeQ.png
-URL: https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8
-Estado: FALLA
+URL: https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
+Estado: FUNCIONA
 ---
-Nombre: Antena 7 HD (1080p) [Not 24/7]
+Nombre: Antena 7 HD (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/zKWFgeQ.png
-URL: https://hls.tvabierta.net/hls/007.m3u8
-Estado: FALLA
+URL: https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
+Estado: FUNCIONA
 ---
-Nombre: Antena 21 (480p)
+Nombre: Antena 21 (720p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QE0XWLh.png
-URL: https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8
-Estado: FALLA
+URL: https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
+Estado: FUNCIONA
 ---
-Nombre: Antena 21 HD (720p) [Not 24/7]
+Nombre: Antena 21 HD (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QE0XWLh.png
-URL: https://hls.tvabierta.net/hls/021.m3u8
-Estado: FALLA
+URL: https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Atabal TV (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/QWR9SOH.png
 URL: https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bajo Techo TV (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -115,13 +108,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/I2wRq88.png
 URL: https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 Estado: FUNCIONA
----
-Nombre: Bani Vision (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png
-URL: https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
-Estado: FALLA
 ---
 Nombre: Bebeto TV (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -185,13 +171,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/3AqCAji.png
 URL: https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 Estado: FUNCIONA
----
-Nombre: Canal 17 RTVD (1080p)
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png
-URL: https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
-Estado: FALLA
 ---
 Nombre: Canal 70 (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -277,12 +256,12 @@ Logo: https://i.imgur.com/eQyjIgf.png
 URL: https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
 Estado: FUNCIONA
 ---
-Nombre: CDN Deportes (720p) [Not 24/7]
+Nombre: CDN Deportes (720p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yU5LqTL.png
-URL: https://hls.tvabierta.net/hls/036.m3u8
-Estado: FALLA
+URL: https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Cenovision HD (720p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -291,12 +270,12 @@ Logo: https://imgur.com/ShPaOvn.jpg
 URL: https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Chinola TV (480p)
+Nombre: Chinola TV (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ybud4dI.png
-URL: https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
-Estado: FALLA
+URL: https://streamtv.wnetwork.app/chinolatv.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Cibaena TV (720p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -331,13 +310,6 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/fJD7OxB.png
 URL: https://streamunoapp.com:3960/live/claroteledomlive.m3u8
-Estado: FUNCIONA
----
-Nombre: Claro Vision TV (720p)
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/MpTgJMJ.png
-URL: https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 Estado: FUNCIONA
 ---
 Nombre: CNT Mas TV (720p) [Not 24/7]
@@ -389,13 +361,6 @@ Logo: https://i.imgur.com/4uV90gw.png
 URL: https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Coral 39 (1080p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/k6cv9A9.png
-URL: https://hls.tvabierta.net/hls/039.m3u8
-Estado: FALLA
----
 Nombre: Cotubanama TV (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -415,7 +380,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jsi4qVb.jpg
 URL: https://cdnfox.hostlagarto.com/cct49/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: CV Vision TV (288p) [Geo-blocked]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -430,13 +395,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/6ML2z17.png
 URL: https://soportedvb.click:3620/live/deultimominutomedialive.m3u8
 Estado: FUNCIONA
----
-Nombre: Del Pueblo TV [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://imgur.com/Pw7ZUT1.jpg
-URL: https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8
-Estado: FALLA
 ---
 Nombre: Delta TV Canal 50 (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -459,12 +417,12 @@ Logo: https://i.imgur.com/FQkLIMR.png
 URL: https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Ecos Canal 57 (1080p) [Not 24/7]
+Nombre: Ecos Canal 57 (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/ccFwraQ.png
-URL: https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8
-Estado: FALLA
+URL: https://live.obitv.com.do/canal57.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Ecovision (720p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -534,7 +492,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/U9OsybQ.jpg
 URL: https://soportedvb.click:3442/live/entunotvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Extra 86 TV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -638,8 +596,8 @@ Nombre: Hilando Fino TV (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/E7ta6g8.png
-URL: https://hilandofinotv.essastream.com:3606/live/canalhilandofinotvlive.m3u8
-Estado: FALLA
+URL: https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Hits 360 TV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -697,13 +655,6 @@ Logo: https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg
 URL: https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: La Caleta TV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/EfMtOja.png
-URL: https://edge.essastream.com/lacaletatv/playlist.m3u8
-Estado: FALLA
----
 Nombre: La Descarga TV [Geo-blocked]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -732,13 +683,6 @@ Logo: https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg
 URL: https://streamunoapp.com:3983/live/larutatvlive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: La Sultana del Este TV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/UNiyOvd.png
-URL: https://micanal.ovh/livestreams/544.EP3QGO4KPL66.m3u8
-Estado: FALLA
----
 Nombre: La Voz de Jesus HD (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -753,19 +697,12 @@ Logo: https://i.imgur.com/Zv8CxZX.png
 URL: https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: La Voz del Tropico (480p) [Geo-blocked]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/DKDFpHt.png
-URL: https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
-Estado: FALLA
----
 Nombre: Laguna TV (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg
 URL: https://cnn.hostlagarto.com/lagutv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Larivision TV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -795,19 +732,12 @@ Logo: https://i.imgur.com/bLutjkf.png
 URL: https://soportedvb.click:3017/live/linierostvlive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Luna TV Canal 53 (720p)
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/EvX5aqI.png
-URL: https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
-Estado: FALLA
----
-Nombre: Luz Divina TV [Not 24/7]
+Nombre: Luz Divina TV (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/BHZw3PK.jpeg
-URL: https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8
-Estado: FALLA
+URL: https://streamtv.wnetwork.app/luzdivinatv.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Maimon TV Canal 3 (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -850,13 +780,6 @@ User-Agent: Predeterminado
 Logo: https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg
 URL: https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
 Estado: FUNCIONA
----
-Nombre: Marla Vision (576p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg
-URL: https://soportedvb.click:3877/live/merlavisionlive.m3u8
-Estado: FALLA
 ---
 Nombre: Mega Cine TV (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -907,13 +830,6 @@ Logo: https://imgur.com/ExoOHQI.jpeg
 URL: https://soportedvb.click:3400/live/montecristitvlive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Montones TV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png
-URL: https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
-Estado: FALLA
----
 Nombre: MorroTV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -926,7 +842,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/wMse6cT.png
 URL: https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Naranja TV (720p)
 Categoría: 🇩🇴 Rep. Dominicana
@@ -970,13 +886,6 @@ Logo: https://rdomint.com/images/station/300.jpg
 URL: https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Nueva Vision 14 (1080p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://imgur.com/0fWQS53.png
-URL: https://live20.bozztv.com/akamaissh101/ssh101/nuevavisionhd/playlist.m3u8
-Estado: FALLA
----
 Nombre: OEPM TV (720p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -998,19 +907,12 @@ Logo: https://i.imgur.com/lizQs3n.png
 URL: https://edge.essastream.com/orbittv/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: OxiTV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/3801-294x165-FFFFFF.jpg
-URL: https://streamunoapp.com:3520/live/oxitvcanal36live.m3u8
-Estado: FALLA
----
 Nombre: Palmar TV [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg
 URL: https://streamunoapp.com:3255/live/palmartvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Peravia Vision (480p) [Geo-blocked]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1054,13 +956,6 @@ Logo: https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png
 URL: https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: R Television [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg
-URL: https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
-Estado: FALLA
----
 Nombre: R&E TV (480p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -1100,15 +995,8 @@ Nombre: RNN (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/12Z9qPw.png
-URL: https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
-Estado: FALLA
----
-Nombre: RNN DOS (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/12Z9qPw.png
-URL: https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8
-Estado: FALLA
+URL: https://live.obitv.com.do/canal27.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Rocavision TV [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1243,13 +1131,6 @@ Logo: https://i.imgur.com/C8dSJM7.png
 URL: https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Tele Antillas (480p)
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/G1pJZkC.png
-URL: https://hls.tvabierta.net/hls/010.m3u8
-Estado: FALLA
----
 Nombre: Tele Azul (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -1339,14 +1220,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TMvV9dF.png
 URL: https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
-Estado: FALLA
----
-Nombre: Telefuturo (Dominican Republic) (480p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/QpnctoU.png
-URL: https://hls.tvabierta.net/hls/023.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Teleimpacto (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1362,13 +1236,6 @@ Logo: https://i.imgur.com/QvKmjvV.png
 URL: https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Telemedios Canal 8 (1080p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/xhEAw7z.png
-URL: https://hls.tvabierta.net/hls/008.m3u8
-Estado: FALLA
----
 Nombre: Telemetro TV [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -1376,11 +1243,11 @@ Logo: https://imgur.com/Ck2NL0t.png
 URL: https://streamunoapp.com:3366/live/telemetrolive.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Telemicro (480p)
+Nombre: Telemicro (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300
 Logo: https://i.imgur.com/WhgySAk.png
-URL: https://live2.telemicro.com.do/live/55/playlist.m3u8
+URL: https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8
 Estado: FALLA
 ---
 Nombre: Telemicro HD (720p) [Geo-blocked]
@@ -1467,13 +1334,6 @@ Logo: https://i.imgur.com/vTfxkjW.png
 URL: http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Teleuniverso (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/gQev8ST.png
-URL: https://hls.tvabierta.net/hls/029.m3u8
-Estado: FALLA
----
 Nombre: Telever (1080p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -1537,12 +1397,12 @@ Logo: https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg
 URL: https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Tora Canal 69
+Nombre: Tora Canal 69 (1080p)
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://latoratv69.com.do/wp-content/themes/bootscore/assets/img/logo-tora-tv.png
-URL: https://tv.wracanal10.com:3012/live/latoratvlive.m3u8
-Estado: FALLA
+URL: https://streamtv.wnetwork.app/latoratv.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Tour Spot TV (1280p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1557,13 +1417,6 @@ User-Agent: Predeterminado
 Logo: https://gia.tv/streams/pptv/208343.jpg
 URL: https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 Estado: FUNCIONA
----
-Nombre: Turismo RDTV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg
-URL: https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
-Estado: FALLA
 ---
 Nombre: TV 10 San Juan (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1717,7 +1570,7 @@ Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://xtratvrd.com/logo512.png
 URL: https://edge.essastream.com/xtratv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Xtremo Channel (720p) [Geo-blocked]
 Categoría: 🇩🇴 Rep. Dominicana
@@ -1733,20 +1586,6 @@ Logo: https://i.imgur.com/YjceEv5.png
 URL: https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: ZAS TV
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/4058-294x165-FFFFFF.jpg
-URL: https://cloud5.zastv.net/hls/zastv.m3u8
-Estado: FALLA
----
-Nombre: Zinc Nombre TV (720p) [Not 24/7]
-Categoría: 🇩🇴 Rep. Dominicana
-User-Agent: Predeterminado
-Logo: https://www.vivalivetv.com/public/files/shows/0/1/3751-294x165-FFFFFF.jpg
-URL: https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8
-Estado: FALLA
----
 Nombre: Zonavision TV (720p) [Not 24/7]
 Categoría: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -1757,7 +1596,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 250
-  Funcionan: 206
-  Fallan: 44
+  Total de streams: 227
+  Funcionan: 213
+  Fallan: 14
 ==================================================

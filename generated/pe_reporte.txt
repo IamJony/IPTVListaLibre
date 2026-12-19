@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - PE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-18 19:59:55.459249
+  Fecha: 2026-12-19 19:15:35.814674
 ==================================================
 
 Nombre: 36 TV Huacho (720p)
@@ -141,7 +141,7 @@ Nombre: ATV+ (1080p)
 Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png
-URL: http://45.171.108.253:8888/ATV/index.m3u8
+URL: http://190.93.224.42/ATV-PLUS/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Autentica Television (720p) [Not 24/7]
@@ -345,7 +345,7 @@ Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/crttwAR.png
 URL: https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Diaspora TV
 Categoría: 🇵🇪 Perú
@@ -422,7 +422,7 @@ Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/byL1zCV.jpeg
 URL: https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Genios TV (1080p)
 Categoría: 🇵🇪 Perú
@@ -554,7 +554,7 @@ Nombre: Latina Clasicos (1080p)
 Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/q0dAWyj.png
-URL: http://45.171.108.253:8888/LATINA/index.m3u8
+URL: https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Latina Noticias 24/7 (1080p)
@@ -688,7 +688,7 @@ Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IqsB6VR.jpeg
 URL: https://eu1.servers10.com:8081/8258/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: ONDA DIGITAL (720p)
 Categoría: 🇵🇪 Perú
@@ -716,13 +716,13 @@ Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Wkdibpv.png
 URL: https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Panamericana TV (1080p)
 Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png
-URL: http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+URL: http://181.224.200.5:2277/play/kkio/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: PBO (1080p)
@@ -1241,14 +1241,14 @@ Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/rxzz6kD.jpeg
 URL: https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Wayra TV (720p)
 Categoría: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/eQLRVFp.png
 URL: https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: WEST (1080p)
 Categoría: 🇵🇪 Perú
@@ -1296,6 +1296,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 184
-  Funcionan: 139
-  Fallan: 45
+  Funcionan: 137
+  Fallan: 47
 ==================================================

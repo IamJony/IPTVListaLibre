@@ -2,7 +2,7 @@
   REPORTE UNIFICADO DE CANALES IPTV EN ESPAÑOL
   Países: AR, BO, CL, CO, CR, CU, DO, EC, SV, GQ, GT, HN, MX, NI, PA, PY, PE, PR, ES, UY, VE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-18 19:59:55.461733
+  Fecha: 2026-12-19 19:15:35.821950
 ============================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -430,7 +430,7 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3YeTu0n.png
 URL: https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Acustik TV (720p)
 País: 🇲🇽 México
@@ -493,7 +493,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/tg6EjTU.png
 URL: https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Agricultura TV (1080p)
 País: 🇨🇱 Chile
@@ -542,6 +542,13 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/pJjzVb2.png
 URL: https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
+Estado: FUNCIONA
+---
+Nombre: AION TV (1080p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/DBvm7YS.png
+URL: https://edge.essastream.com/aiontelevision/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Aire de Santa Fe (1080p)
@@ -614,13 +621,6 @@ Logo: https://i.imgur.com/4BSKCQT.png
 URL: https://srv.panelcast.net/dorian/dorian/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: Allegro HD (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/bRH34Rn.png
-URL: http://158.172.155.130:8000/play/a0dn/index.m3u8
-Estado: FALLA
----
 Nombre: Almeria 24h TV (1080p)
 País: 🇪🇸 España
 User-Agent: Predeterminado
@@ -647,7 +647,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/KWvVLhc.png
 URL: https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Alternativa TV (720p)
 País: 🇨🇱 Chile
@@ -661,7 +661,7 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://tv.alterna.ar/alternatv.png
 URL: https://tv.alterna.ar/web/live.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Altura TV (720p)
 País: 🇵🇪 Perú
@@ -1038,7 +1038,7 @@ Nombre: ATV+ (1080p)
 País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/5/56/ATV%2B_logo_2020.png
-URL: http://45.171.108.253:8888/ATV/index.m3u8
+URL: http://190.93.224.42/ATV-PLUS/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Audaz TV (432p) [Not 24/7]
@@ -1096,6 +1096,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/MNw5cJH.jpg
 URL: https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
 Estado: FALLA
+---
+Nombre: AXN (Spain) (720p)
+País: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: AXN CEE
 País: 🇪🇸 España
@@ -1186,7 +1193,7 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g1BFoSs.png
 URL: https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Azteca 7 (1080p)
 País: 🇲🇽 México
@@ -1213,8 +1220,8 @@ Nombre: Azteca Internacional (1080p)
 País: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png
-URL: http://167.249.23.102:8000/play/a0a3/index.m3u8
-Estado: FALLA
+URL: https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Azteca Uno (1080p)
 País: 🇲🇽 México
@@ -1279,6 +1286,13 @@ Logo: https://i.imgur.com/4DfnOTA.png
 URL: http://181.78.106.127:5000/play/ca064/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Bani Vision (720p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png
+URL: https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
+Estado: FUNCIONA
+---
 Nombre: Barbe TV (720p) [Not 24/7]
 País: 🇬🇹 Guatemala
 User-Agent: Predeterminado
@@ -1319,7 +1333,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/ktasO33.png
 URL: https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Beats Radio (480p)
 País: 🇦🇷 Argentina
@@ -1697,7 +1711,7 @@ País: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IDvpRNI.png
 URL: https://s5.mexside.net:1936/medios/medios/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: CaliTV (1080p)
 País: 🇨🇴 Colombia
@@ -2145,7 +2159,7 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ILfXDRs.png
 URL: https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 7 TV (720p)
 País: 🇦🇷 Argentina
@@ -2229,7 +2243,7 @@ País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/w5e1d8k.png
 URL: https://video2.lhdserver.es/canal9cosespu/live.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 9 Link (720p)
 País: 🇦🇷 Argentina
@@ -2397,7 +2411,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png
 URL: http://15.204.246.24:8080/Canal13HD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 13 (Guatemala) (720p)
 País: 🇬🇹 Guatemala
@@ -2707,13 +2721,6 @@ Logo: https://i.imgur.com/l9kDNld.jpeg
 URL: http://45.5.118.152:8000/play/a08z/index.m3u8
 Estado: FALLA
 ---
-Nombre: Canal 63 TV Catolico Corinto (720p)
-País: 🇸🇻 El Salvador
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/SJigdlY.jpeg
-URL: http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
-Estado: FALLA
----
 Nombre: Canal 65 (1080p) [Not 24/7]
 País: 🇸🇻 El Salvador
 User-Agent: Predeterminado
@@ -2726,7 +2733,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/LfcHA2d.jpg
 URL: https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 79 La Costa (240p)
 País: 🇦🇷 Argentina
@@ -2796,7 +2803,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ew44KOZ.png
 URL: https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Calima TV (720p)
 País: 🇨🇴 Colombia
@@ -2938,6 +2945,13 @@ Logo: https://i.imgur.com/NAvMyZK.png
 URL: http://190.181.61.93:8000/play/a00q/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Canal Hollywood (1080p)
+País: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png
+URL: http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Canal I (1080p)
 País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
@@ -2956,8 +2970,8 @@ Nombre: Canal Institucional (1080p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/hqfQVrU.png
-URL: http://190.61.47.54:8000/play/a00v/index.m3u8
-Estado: FALLA
+URL: http://190.109.2.92:8000/play/a00z/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Canal IPe (720p)
 País: 🇵🇪 Perú
@@ -3251,14 +3265,14 @@ País: 🇨🇴 Colombia
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/Vs1H6bK.png
 URL: https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal TRV (576p)
 País: 🇸🇻 El Salvador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5QKQ2E.png
 URL: https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal TV3 (720p) [Not 24/7]
 País: 🇨🇴 Colombia
@@ -3496,7 +3510,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yU5LqTL.png
 URL: https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: CDNN 23 (1080p) [Not 24/7]
 País: 🇳🇮 Nicaragua
@@ -3580,7 +3594,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/PRijvR0.png
 URL: http://15.204.246.24:8080/CHVHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Chiloe Red 25 (720p)
 País: 🇨🇱 Chile
@@ -3778,6 +3792,13 @@ Logo: https://i.imgur.com/fJD7OxB.png
 URL: https://streamunoapp.com:3960/live/claroteledomlive.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Claro Vision TV (720p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/MpTgJMJ.png
+URL: https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
+Estado: FUNCIONA
+---
 Nombre: Club TV (720p)
 País: 🇨🇱 Chile
 User-Agent: Predeterminado
@@ -3846,7 +3867,7 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png
 URL: https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: CNT Mas TV (720p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -4021,7 +4042,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.m3u.cl/logo/422_Cooperativa.png
 URL: https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Coral TV (720p)
 País: 🇧🇴 Bolivia
@@ -4140,7 +4161,7 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png
 URL: https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Cristo TV (480p)
 País: 🇬🇹 Guatemala
@@ -4350,14 +4371,7 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/crttwAR.png
 URL: https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
-Estado: FALLA
----
-Nombre: DeporTV (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/THk9ARS.png
-URL: http://158.172.155.130:8000/play/a09y/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Desde El Sur TV
 País: 🇺🇾 Uruguay
@@ -4454,7 +4468,7 @@ Nombre: Disney Channel Latin America (1080p)
 País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
-URL: http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
+URL: http://45.185.163.75:8000/play/a02j/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Disney Channel Latin America Center (1080p)
@@ -4546,7 +4560,7 @@ País: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png
 URL: https://master.tucableip.com/dmoda/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Doble C Television (720p)
 País: 🇵🇪 Perú
@@ -4819,7 +4833,7 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png
 URL: https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Mundo del Campo (1080p)
 País: 🇨🇴 Colombia
@@ -5078,7 +5092,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://imgur.com/U9OsybQ.jpg
 URL: https://soportedvb.click:3442/live/entunotvlive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: EPA! TV (720p)
 País: 🇨🇱 Chile
@@ -5101,19 +5115,12 @@ Logo: https://i.imgur.com/8mdSWO4.jpg
 URL: https://inliveserver.com:1936/8392/8392/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: ESPN Premium
+Nombre: ESPN Premium HD
 País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png
-URL: http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
-Estado: FALLA
----
-Nombre: ESPN Premium HD (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png
-URL: http://158.172.155.130:8000/play/a0ao/index.m3u8
-Estado: FALLA
+URL: http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Esport3 (1080p) [Geo-blocked]
 País: 🇪🇸 España
@@ -5211,7 +5218,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/Waf1SOq.png
 URL: https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Eureka (1080p) [Geo-blocked]
 País: 🇨🇴 Colombia
@@ -5330,7 +5337,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/bXWzstH.png
 URL: https://stream.farra.com.py/live/farra_low.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Fe Viviente (480p)
 País: 🇬🇹 Guatemala
@@ -5547,7 +5554,7 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/byL1zCV.jpeg
 URL: https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: GalaxiATeVe (360p)
 País: 🇩🇴 Rep. Dominicana
@@ -5653,13 +5660,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/br9TNG8.png
 URL: https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
 Estado: FUNCIONA
----
-Nombre: Gigavision (1080p)
-País: 🇧🇴 Bolivia
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/fE3BkcT.png
-URL: http://158.172.155.130:8000/play/a0e7/index.m3u8
-Estado: FALLA
 ---
 Nombre: Gigavision La Paz (1080p)
 País: 🇧🇴 Bolivia
@@ -6107,7 +6107,7 @@ País: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1nHxdkR.png
 URL: https://s2.tvdatta.com:3753/hybrid/play.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Informe TV (1080p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -6198,7 +6198,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/24qGdyn.jpeg
 URL: https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Isla TV (480p)
 País: 🇻🇪 Venezuela
@@ -6401,14 +6401,14 @@ País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/MO4w3OT.jpeg
 URL: https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: KandelaTV (480p)
 País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cCFxyIp.jpg
 URL: https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Karibena (720p)
 País: 🇵🇪 Perú
@@ -6751,7 +6751,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg
 URL: https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Larivision TV (720p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -6772,7 +6772,7 @@ País: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: LatacungaTV (360p)
 País: 🇪🇨 Ecuador
@@ -6799,7 +6799,7 @@ Nombre: Latina Clasicos (1080p)
 País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/q0dAWyj.png
-URL: http://45.171.108.253:8888/LATINA/index.m3u8
+URL: https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Latina Noticias 24/7 (1080p)
@@ -6898,7 +6898,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/bLutjkf.png
 URL: https://soportedvb.click:3017/live/linierostvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: LiraTV (720p)
 País: 🇪🇸 España
@@ -6926,7 +6926,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/xWY2568.png
 URL: https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Lobo TV (720p)
 País: 🇲🇽 México
@@ -7011,6 +7011,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/KBYUOcP.png
 URL: https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8
 Estado: FALLA
+---
+Nombre: Luna TV Canal 53 (1080p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/EvX5aqI.png
+URL: https://stream.lunatv.do/hls/prueba.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Luz Divina TV (1080p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -7124,12 +7131,12 @@ Logo: https://i.imgur.com/4cg51eE.png
 URL: https://v1.tustreaming.cl/margamargatv/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Maria Vision (1080p)
+Nombre: Maria Vision (360p) [Not 24/7]
 País: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GylOPxE.png
-URL: http://200.122.223.13:55000/play/a022/index.m3u8
-Estado: FALLA
+URL: https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Mario Pinto TV (720p) [Not 24/7]
 País: 🇪🇨 Ecuador
@@ -7241,7 +7248,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HMZRVL5.jpeg
 URL: https://maximatv.net/hls/stream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Maxivision Canal 8 (1080p)
 País: 🇪🇨 Ecuador
@@ -7535,7 +7542,7 @@ País: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TG1T5Oh.png
 URL: https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Milenium Tvi (1080p)
 País: 🇪🇨 Ecuador
@@ -7640,6 +7647,13 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SuVO9T7.png
 URL: https://h.jcp.live.opencaster.com/play_src/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Montones TV (720p)
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png
+URL: https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Monumental TV (1080p)
@@ -8004,6 +8018,13 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/lJCIqYn.png
 URL: http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
+Estado: FALLA
+---
+Nombre: Nickelodeon (Spain) HD (720p)
+País: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/E84jnP8.png
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: NicoyaTV (720p) [Not 24/7]
@@ -8046,14 +8067,14 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jTX2vp0.png
 URL: https://ntvcanal7.com.ar:81/dash/stream.mpd
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Nortena Tv (1080p)
 País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU
 URL: https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Nortevision (1080p)
 País: 🇪🇸 España
@@ -8074,14 +8095,14 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: No disponible
 URL: https://edge.essastream.com/noticias16/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Noticias RCN (720p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/FMX4QCM.png
 URL: https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Noticiero 90 Minutos (1080p)
 País: 🇨🇴 Colombia
@@ -8158,7 +8179,7 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IqsB6VR.jpeg
 URL: https://eu1.servers10.com:8081/8258/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Oasis Television (720p) [Not 24/7]
 País: 🇻🇪 Venezuela
@@ -8179,7 +8200,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/u9umNKp.jpeg
 URL: https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Occidental TV
 País: 🇵🇾 Paraguay
@@ -8375,7 +8396,7 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Wkdibpv.png
 URL: https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Pakapaka (1080p)
 País: 🇦🇷 Argentina
@@ -8396,7 +8417,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg
 URL: https://streamunoapp.com:3255/live/palmartvlive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: PalMundo FM (1080p)
 País: 🇨🇱 Chile
@@ -8409,7 +8430,7 @@ Nombre: Panamericana TV (1080p)
 País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_Panamericana_2020.png/1280px-Logo_Panamericana_2020.png
-URL: http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+URL: http://181.224.200.5:2277/play/kkio/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Panc TV (720p) [Not 24/7]
@@ -8461,12 +8482,12 @@ Logo: https://i.imgur.com/BzBX7Qx.jpeg
 URL: https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 Estado: FUNCIONA
 ---
-Nombre: PAT (1080p)
+Nombre: PAT (576p)
 País: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/4A7R2Jt.png
-URL: http://158.172.155.130:8000/play/a0e6/index.m3u8
-Estado: FALLA
+URL: http://186.33.57.100:8000/play/a1vm/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Patagonia Radio TV (720p)
 País: 🇨🇱 Chile
@@ -8494,7 +8515,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/mNuv3OL.png
 URL: https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Peniel K&Y (480p)
 País: 🇬🇹 Guatemala
@@ -8655,7 +8676,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/4exfvPt.png
 URL: https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: POP World TV (720p)
 País: 🇪🇸 España
@@ -8788,7 +8809,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/9/9f/Promar_Television.png
 URL: https://vcp.myplaytv.com/promar/promar/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Pronems TV (1080p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -8951,19 +8972,19 @@ Logo: https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-40
 URL: https://cdn.kift.live/live/quantumtvla/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Quiero Musica en mi Idioma (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/RO9Dz3X.png
-URL: http://158.172.155.130:8000/play/a00a/index.m3u8
-Estado: FALLA
----
 Nombre: Quince UCR (720p) [Not 24/7]
 País: 🇨🇷 Costa Rica
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/U7DUlem.png
 URL: http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8
 Estado: FALLA
+---
+Nombre: R Television (720p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg
+URL: https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
+Estado: FUNCIONA
 ---
 Nombre: R&E TV (480p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -8977,7 +8998,7 @@ País: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/dDg3jbh.jpeg
 URL: https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio 3 (720p)
 País: 🇪🇸 España
@@ -9026,7 +9047,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8DXWU8z.png
 URL: https://v2.tustreaming.cl/americamovil/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Ancoa TV (720p)
 País: 🇨🇱 Chile
@@ -9180,7 +9201,7 @@ País: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/mpcIbrH.jpg
 URL: http://190.107.232.9:8082/livestream/stream.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Radio Fiesta de Milagros TV (1080p)
 País: 🇭🇳 Honduras
@@ -9194,14 +9215,14 @@ País: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1nNnYQO.png
 URL: https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Frecuencia Uno (720p)
 País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png
 URL: https://v1.tustreaming.cl/frecuencia1tv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Guaira TV
 País: 🇵🇾 Paraguay
@@ -9238,12 +9259,12 @@ Logo: https://kollasuyobucket.s3.amazonaws.com/wp_files/2022/08/01/rk-white-500.
 URL: https://azura2.bitstreaming.net/hls/kollasuyo3/live.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Radio La Kalle 96.9 FM Bogota (1080p)
+Nombre: Radio La Kalle 96.9 FM Bogota (720p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://www.tdtparatodos.tv/sites/default/files/la_kalle.png
-URL: http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
-Estado: FALLA
+URL: https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Radio La Nueva 97.7 FM Tulcan (1080p)
 País: 🇪🇨 Ecuador
@@ -9278,14 +9299,14 @@ País: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yzSNWZ3.png
 URL: https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Nuble (720p)
 País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://cdn.m3u.cl/logo/870_Radio_Nuble.png
 URL: https://tv.telselec.cl:3376/live/nublefmlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Omega TV (720p) [Not 24/7]
 País: 🇭🇳 Honduras
@@ -9733,7 +9754,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3jj0MQP.jpg
 URL: https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Red DTV (1080p)
 País: 🇧🇴 Bolivia
@@ -9931,6 +9952,13 @@ Logo: https://i.imgur.com/12Z9qPw.png
 URL: https://live.obitv.com.do/canal27.m3u8
 Estado: FUNCIONA
 ---
+Nombre: RNN DOS (1080p)
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/12Z9qPw.png
+URL: https://live.obitv.com.do/canal67.m3u8
+Estado: FUNCIONA
+---
 Nombre: Rocavision TV [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
@@ -10083,7 +10111,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/rrCJyza.png
 URL: https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Rumba TV (1080p)
 País: 🇨🇴 Colombia
@@ -10188,7 +10216,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/z94YCpH.png
 URL: https://v4.tustreaming.cl/sannicolastv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: San Pedro TV (1080p) [Not 24/7]
 País: 🇦🇷 Argentina
@@ -10258,7 +10286,7 @@ País: 🇬🇹 Guatemala
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VShjB3o.png
 URL: https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Satel Canal 4
 País: 🇨🇴 Colombia
@@ -10328,7 +10356,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/oYQoWAB.png
 URL: https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Sercano TV (720p) [Not 24/7]
 País: 🇭🇳 Honduras
@@ -10545,7 +10573,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jOroeJZ.png
 URL: https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Sono Onda TV (720p)
 País: 🇪🇨 Ecuador
@@ -10659,19 +10687,12 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_202
 URL: http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Star Channel (Colombia) (1080p)
-País: 🇨🇴 Colombia
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
-URL: http://190.61.47.54:8000/play/a035/index.m3u8
-Estado: FALLA
----
 Nombre: Storie Criminali
 País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png
 URL: https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: StreamForce 360 (1080p)
 País: 🇨🇴 Colombia
@@ -10939,6 +10960,13 @@ Logo: https://i.imgur.com/okK02EN.png
 URL: http://186.33.57.100:8000/play/a2bd/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: TCM (Spain) (1080p)
+País: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/juCNJxd.png
+URL: http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: TDI Colombia (1080p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
@@ -11009,12 +11037,12 @@ Logo: https://i.imgur.com/JcuV9ZE.png
 URL: https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Tele Amiga (720p)
+Nombre: Tele Amiga (480p) [Not 24/7]
 País: 🇨🇴 Colombia
-User-Agent: Predeterminado
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/gBZFZNv.png
-URL: http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8
-Estado: FALLA
+URL: https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Tele Azul (720p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -11109,10 +11137,10 @@ Estado: FALLA
 ---
 Nombre: Tele Vid (1080p)
 País: 🇨🇴 Colombia
-User-Agent: Predeterminado
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/OZ4kiXP.png
-URL: http://200.122.223.13:55000/play/a01n/index.m3u8
-Estado: FALLA
+URL: https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Tele Yucatan (1080p) [Geo-blocked]
 País: 🇲🇽 México
@@ -11156,13 +11184,6 @@ Logo: https://i.imgur.com/6WMV2Az.png
 URL: http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Teleantioquia Plus (1080p)
-País: 🇨🇴 Colombia
-User-Agent: Predeterminado
-Logo: https://static.wikia.nocookie.net/logopedia/images/b/b0/TeleantioquiaPlus.svg/revision/latest/scale-to-width-down/320?cb=20260826013823&path-prefix=es
-URL: http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8
-Estado: FALLA
----
 Nombre: TeleAragua (480p)
 País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
@@ -11175,7 +11196,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nh4sNVI.png
 URL: https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TeleBilbao (384p)
 País: 🇪🇸 España
@@ -11245,7 +11266,7 @@ País: 🇨🇴 Colombia
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/su7Y5bC.png
 URL: https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TeleCauquenes (720p)
 País: 🇨🇱 Chile
@@ -11338,13 +11359,6 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_
 URL: http://181.224.255.210:8001/play/a0q5
 Estado: FUNCIONA
 ---
-Nombre: Telefe Buenos Aires (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png
-URL: http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-Estado: FALLA
----
 Nombre: Telefe Internacional (1080p)
 País: 🇦🇷 Argentina
 User-Agent: Predeterminado
@@ -11380,7 +11394,14 @@ Logo: https://i.imgur.com/y0a0xwY.png
 URL: https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Telefuturo (1080p)
+Nombre: Telefuturo (Dominican Republic) (480p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/QpnctoU.png
+URL: https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
+Estado: FUNCIONA
+---
+Nombre: Telefuturo (Paraguay) (1080p)
 País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/6lVrFvb.png
@@ -11422,12 +11443,12 @@ Logo: https://i.imgur.com/dBEysOV.png
 URL: https://vpss2003.streamprolive.com/hls/live.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Teleislas (720p)
+Nombre: Teleislas (576p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/aKHGRyk.png
-URL: http://190.61.47.54:8000/play/a015/index.m3u8
-Estado: FALLA
+URL: http://181.78.211.244:8005/play/a08d/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Telelima (1080p)
 País: 🇵🇪 Perú
@@ -11786,6 +11807,13 @@ Logo: https://i.imgur.com/vTfxkjW.png
 URL: http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Teleuniverso (480p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/gQev8ST.png
+URL: https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
+Estado: FALLA
+---
 Nombre: Televen (1080p)
 País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
@@ -11952,7 +11980,7 @@ País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/vPwiJTw.png
 URL: https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Tevesur (720p)
 País: 🇵🇪 Perú
@@ -12036,7 +12064,7 @@ País: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/gsgXGEj.png
 URL: https://videohd.live:19360/8008/8008.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TL Estrella (1080p)
 País: 🇧🇴 Bolivia
@@ -12073,26 +12101,12 @@ Logo: https://i.imgur.com/Rvm38Mu.png
 URL: http://138.121.15.230:9002/TELENOVELAS/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Tlnovelas Mexico (1080p)
-País: 🇲🇽 México
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png
-URL: http://167.249.23.102:8000/play/a0g8/index.m3u8
-Estado: FALLA
----
 Nombre: TN8 (1080p)
 País: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/m0Zdxiz.png
 URL: https://streamingcws30.com/tn8/videotn8/playlist.m3u8
 Estado: FUNCIONA
----
-Nombre: TN (1080p)
-País: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/vFwPhPS.png
-URL: http://158.172.155.130:8000/play/a0dp/index.m3u8
-Estado: FALLA
 ---
 Nombre: TNE (720p) [Not 24/7]
 País: 🇨🇱 Chile
@@ -12127,7 +12141,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 URL: http://181.78.79.131:8000/play/a0q9
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TNT Sports Premium HD
 País: 🇨🇱 Chile
@@ -12274,7 +12288,7 @@ País: 🇨🇷 Costa Rica
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/aadWnIx.jpg
 URL: https://liveingesta118.cdnmedia.tv/trivisionlive/rtmp01-900/chunklist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Trivu (1080p)
 País: 🇵🇪 Perú
@@ -12323,7 +12337,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG
 URL: https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TSi
 País: 🇭🇳 Honduras
@@ -12379,6 +12393,13 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://gia.tv/streams/pptv/208343.jpg
 URL: https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: Turismo RDTV (720p) [Not 24/7]
+País: 🇩🇴 Rep. Dominicana
+User-Agent: Predeterminado
+Logo: https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg
+URL: https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Turismo Travel TV
@@ -12526,7 +12547,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cateqjx.jpeg
 URL: https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Tv Carigso (720p)
 País: 🇧🇴 Bolivia
@@ -12582,7 +12603,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/i6EnVZa.png
 URL: https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Cotui Canal 31 (1080p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -12645,7 +12666,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ahz7X7u.png
 URL: https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Familia (720p)
 País: 🇻🇪 Venezuela
@@ -12722,7 +12743,7 @@ País: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png
 URL: https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Latina (1080p)
 País: 🇧🇴 Bolivia
@@ -12883,7 +12904,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/r3urUnn.png
 URL: https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Publica Fueguina (1080p)
 País: 🇦🇷 Argentina
@@ -13036,8 +13057,8 @@ Nombre: TVAgro (1080p)
 País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/9nzY7Ch.png
-URL: http://190.61.47.54:8000/play/a01k/index.m3u8
-Estado: FALLA
+URL: http://186.33.57.100:8000/play/a1t8/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: TVC (Ecuador) (1080p)
 País: 🇪🇨 Ecuador
@@ -13191,7 +13212,7 @@ País: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/tMl4ISO.png
 URL: https://vs20.live.opencaster.com/diego_57244803/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TVM Cordoba (1080p) [Not 24/7]
 País: 🇪🇸 España
@@ -13212,7 +13233,7 @@ País: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://intervenhosting.net/imagenes/tvmparati.jpg
 URL: https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TVMax (1080p)
 País: 🇵🇦 Panamá
@@ -13247,7 +13268,7 @@ País: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3FKZHL4.png
 URL: http://15.204.246.24:8080/TVNHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TVN (Dominican Republic) (1080p) [Not 24/7]
 País: 🇩🇴 Rep. Dominicana
@@ -13618,7 +13639,7 @@ País: 🇵🇾 Paraguay
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Co3YrU0.png
 URL: https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Uniregion TV (1080p)
 País: 🇨🇱 Chile
@@ -14164,14 +14185,14 @@ País: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png
 URL: https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: VR Canal 21 Nasca (720p)
 País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/rxzz6kD.jpeg
 URL: https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: VTV (Argentina) (720p) [Not 24/7]
 País: 🇦🇷 Argentina
@@ -14227,7 +14248,7 @@ País: 🇵🇷 Puerto Rico
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/kqq7tD9.png
 URL: https://wapa.hostless.app/WAPA-TV-4-1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: WAPA-TV 4.2 (720p) [Not 24/7]
 País: 🇵🇷 Puerto Rico
@@ -14255,7 +14276,7 @@ País: 🇵🇪 Perú
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/eQLRVFp.png
 URL: https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: WCLO 50.1 (720p)
 País: 🇵🇷 Puerto Rico
@@ -14479,7 +14500,7 @@ País: 🇩🇴 Rep. Dominicana
 User-Agent: Predeterminado
 Logo: https://xtratvrd.com/logo512.png
 URL: https://edge.essastream.com/xtratv/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Xtrema Accion
 País: 🇦🇷 Argentina
@@ -14670,13 +14691,6 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.sv
 URL: https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Studio Universal Latin America Brazil (720p)
-Categoría: 🎬 Cine
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png
-URL: http://187.102.210.46/universo/index.m3u8
-Estado: FALLA
----
 Nombre: Star Channel (Chile) (720p)
 Categoría: 🎬 Cine
 User-Agent: Predeterminado
@@ -14736,33 +14750,33 @@ Estado: FUNCIONA
 
 ============================================================
   RESUMEN GLOBAL
-  Total de streams probados: 2104
-  Funcionan: 1531
-  Fallan:    573
-  Canales únicos: 1531
+  Total de streams probados: 2106
+  Funcionan: 1545
+  Fallan:    561
+  Canales únicos: 1545
 
   DESGLOSE POR PAÍS
-    🇦🇷 Argentina: 143 OK / 58 FAIL (total 201)
-    🇧🇴 Bolivia: 65 OK / 27 FAIL (total 92)
-    🇨🇱 Chile: 172 OK / 32 FAIL (total 204)
-    🇨🇴 Colombia: 105 OK / 31 FAIL (total 136)
-    🇨🇷 Costa Rica: 51 OK / 15 FAIL (total 66)
+    🇦🇷 Argentina: 144 OK / 51 FAIL (total 195)
+    🇧🇴 Bolivia: 65 OK / 26 FAIL (total 91)
+    🇨🇱 Chile: 166 OK / 38 FAIL (total 204)
+    🇨🇴 Colombia: 112 OK / 22 FAIL (total 134)
+    🇨🇷 Costa Rica: 52 OK / 14 FAIL (total 66)
     🇨🇺 Cuba: 2 OK / 2 FAIL (total 4)
-    🇩🇴 Rep. Dominicana: 213 OK / 14 FAIL (total 227)
-    🇪🇨 Ecuador: 62 OK / 21 FAIL (total 83)
-    🇸🇻 El Salvador: 20 OK / 16 FAIL (total 36)
+    🇩🇴 Rep. Dominicana: 217 OK / 20 FAIL (total 237)
+    🇪🇨 Ecuador: 61 OK / 22 FAIL (total 83)
+    🇸🇻 El Salvador: 19 OK / 16 FAIL (total 35)
     🇬🇶 Guinea Ecuatorial: 2 OK / 1 FAIL (total 3)
-    🇬🇹 Guatemala: 35 OK / 31 FAIL (total 66)
+    🇬🇹 Guatemala: 34 OK / 32 FAIL (total 66)
     🇭🇳 Honduras: 52 OK / 29 FAIL (total 81)
-    🇲🇽 México: 110 OK / 74 FAIL (total 184)
+    🇲🇽 México: 111 OK / 72 FAIL (total 183)
     🇳🇮 Nicaragua: 7 OK / 13 FAIL (total 20)
     🇵🇦 Panamá: 16 OK / 7 FAIL (total 23)
-    🇵🇾 Paraguay: 37 OK / 31 FAIL (total 68)
-    🇵🇪 Perú: 139 OK / 45 FAIL (total 184)
-    🇵🇷 Puerto Rico: 20 OK / 6 FAIL (total 26)
-    🇪🇸 España: 192 OK / 91 FAIL (total 283)
+    🇵🇾 Paraguay: 35 OK / 33 FAIL (total 68)
+    🇵🇪 Perú: 137 OK / 47 FAIL (total 184)
+    🇵🇷 Puerto Rico: 19 OK / 7 FAIL (total 26)
+    🇪🇸 España: 209 OK / 78 FAIL (total 287)
     🇺🇾 Uruguay: 10 OK / 2 FAIL (total 12)
-    🇻🇪 Venezuela: 61 OK / 26 FAIL (total 87)
+    🇻🇪 Venezuela: 58 OK / 29 FAIL (total 87)
 
-  CINE: 17 OK / 1 FAIL (total 18)
+  CINE: 17 OK / 0 FAIL (total 17)
 ============================================================

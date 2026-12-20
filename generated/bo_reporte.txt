@@ -1,15 +1,15 @@
 ==================================================
   REPORTE DE CANALES IPTV - BO
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-19 19:15:35.809619
+  Fecha: 2026-12-20 19:32:26.351642
 ==================================================
 
 Nombre: Abya Yala TV (720p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://abyayala.tv.bo/wp-content/uploads/2024/04/MOSCA-BLANCA-OK-308x189.png
-URL: http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8
-Estado: FALLA
+URL: http://190.181.61.93:8000/play/a00m/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Alegria TV (720p)
 Categoría: 🇧🇴 Bolivia
@@ -57,8 +57,8 @@ Nombre: AYNI TV (1080p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/SPCkBR8/ayni-tv-bo.png
-URL: http://15.204.246.24:8080/AyniTVHD/index.m3u8
-Estado: FALLA
+URL: https://edge.enhdtv.com/aynitv/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Bolivia Punto TV (1080p)
 Categoría: 🇧🇴 Bolivia
@@ -155,15 +155,15 @@ Nombre: CTV (Bolivia) (1080p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://ctvbolivia.com/wp-content/uploads/2026/06/Red-Nacional.png
-URL: http://15.204.246.24:8080/CTVHD/index.m3u8
-Estado: FALLA
+URL: http://190.181.61.93:8000/play/a005/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: CVC (1080p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/taGdzLe.png
-URL: http://15.204.246.24:8080/CVCHD/index.m3u8
-Estado: FALLA
+URL: http://190.181.61.93:8000/play/a00p/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Delta TV
 Categoría: 🇧🇴 Bolivia
@@ -207,12 +207,12 @@ Logo: https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png
 URL: http://186.33.57.100:8000/play/a2il/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: F10 HD (720p)
+Nombre: F10 HD (1080p) [Geo-blocked]
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/OEsT0KN.png
-URL: http://15.204.246.24:8080/F10HD/index.m3u8
-Estado: FALLA
+URL: https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
+Estado: FUNCIONA
 ---
 Nombre: FAP TV (720p)
 Categoría: 🇧🇴 Bolivia
@@ -274,8 +274,8 @@ Nombre: Palenque TV (576p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/wAIBvaO.png
-URL: http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
-Estado: FALLA
+URL: http://190.181.61.93:8000/play/a009/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: PAT (576p)
 Categoría: 🇧🇴 Bolivia
@@ -302,8 +302,8 @@ Nombre: Poder de Dios TV (1080p)
 Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/jUfRz3L.png
-URL: http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8
-Estado: FALLA
+URL: http://186.33.57.100:8000/play/a2h1/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: PTV (Bolivia) (720p)
 Categoría: 🇧🇴 Bolivia
@@ -331,7 +331,7 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png
 URL: https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Kollasuyo (720p)
 Categoría: 🇧🇴 Bolivia
@@ -373,13 +373,6 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/YC5FRmq.png
 URL: https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
-Estado: FALLA
----
-Nombre: Red DTV (1080p)
-Categoría: 🇧🇴 Bolivia
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/fK0g2CK.png
-URL: http://15.204.246.24:8080/DTVHD/index.m3u8
 Estado: FALLA
 ---
 Nombre: Red Rubi (720p)
@@ -457,7 +450,7 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/8GzjELt.jpeg
 URL: https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Sucremanta TV (1080p)
 Categoría: 🇧🇴 Bolivia
@@ -506,13 +499,6 @@ Categoría: 🇧🇴 Bolivia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nhg1uM9.png
 URL: https://183.giatvcdn.com/ssh101/ssh101/carigsotv2026/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: TV Culturas (576p)
-Categoría: 🇧🇴 Bolivia
-User-Agent: Predeterminado
-Logo: https://comteco.com.bo/img/upload/canales/lBVfEh.png
-URL: http://15.204.246.24:8080/TVCulturasSD/index.m3u8
 Estado: FALLA
 ---
 Nombre: TV Latina (1080p)
@@ -644,7 +630,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 91
-  Funcionan: 65
-  Fallan: 26
+  Total de streams: 89
+  Funcionan: 69
+  Fallan: 20
 ==================================================

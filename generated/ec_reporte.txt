@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - EC
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-19 19:15:35.812326
+  Fecha: 2026-12-20 19:32:26.354447
 ==================================================
 
 Nombre: Asomavision (614p)
@@ -65,7 +65,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/tnFZY5O.png
 URL: https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Ecuador TV (1080p)
 Categoría: 🇪🇨 Ecuador
@@ -135,7 +135,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/koMQZNX.png
 URL: https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: IeanJesus Ecuador (720p)
 Categoría: 🇪🇨 Ecuador
@@ -184,7 +184,7 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://magicatv.com/magicatv-logo-512.png
 URL: https://magicatv.4pu.com/hls/stream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Majestad Television (720p)
 Categoría: 🇪🇨 Ecuador
@@ -366,14 +366,14 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/mpcIbrH.jpg
 URL: http://190.107.232.9:8082/livestream/stream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio FM Mundo Quito (1080p)
 Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1nNnYQO.png
 URL: https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Radio La Nueva 97.7 FM Tulcan (1080p)
 Categoría: 🇪🇨 Ecuador
@@ -408,6 +408,13 @@ Categoría: 🇪🇨 Ecuador
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Pzf2ZAW.png
 URL: https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+Estado: FUNCIONA
+---
+Nombre: REY TV Canal 39 (720p)
+Categoría: 🇪🇨 Ecuador
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Vsa29Jx.jpeg
+URL: https://cloudvideo.servers10.com:8081/8064/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: RTRTV (1080p)
@@ -588,7 +595,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 83
-  Funcionan: 61
-  Fallan: 22
+  Total de streams: 84
+  Funcionan: 59
+  Fallan: 25
 ==================================================

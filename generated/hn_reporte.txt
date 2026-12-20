@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - HN
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-19 19:15:35.813258
+  Fecha: 2026-12-20 19:32:26.355281
 ==================================================
 
 Nombre: Alfa & Omega Vision (480p) [Not 24/7]
@@ -30,7 +30,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Jytpy32.png
 URL: https://novacasthd.com/hls/azatvhn/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Azteca Honduras (720p)
 Categoría: 🇭🇳 Honduras
@@ -44,7 +44,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/m5hNyNE.png
 URL: https://novacasthd.com/hls/buendiamundo/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Campus TV (480p) [Not 24/7]
 Categoría: 🇭🇳 Honduras
@@ -186,6 +186,13 @@ Logo: https://i.imgur.com/cteBdAJ.jpg
 URL: https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
 Estado: FUNCIONA
 ---
+Nombre: HCH (720p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/2CB5ezq.png
+URL: https://streaming.onnethn.com/HCH/playlist.m3u8
+Estado: FUNCIONA
+---
 Nombre: ICN Digital
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
@@ -289,7 +296,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maya_TV_logo.png/960px-Maya_TV_logo.png
 URL: https://media.streambrothers.com:19360/8036/8036.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Metro TV (Honduras) (720p)
 Categoría: 🇭🇳 Honduras
@@ -557,12 +564,12 @@ Logo: https://i.imgur.com/V9Fpd3Y.png
 URL: http://45.166.93.156:9999/play/a0jo/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: VTV (Honduras) (480p) [Not 24/7]
+Nombre: VTV (Honduras) (720p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/CsPkwD5.png
-URL: https://d3q93l5bumjyoq.cloudfront.net/index.m3u8
-Estado: FALLA
+URL: https://streaming.onnethn.com/VTV/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Waldivision Internacional
 Categoría: 🇭🇳 Honduras
@@ -574,7 +581,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 81
-  Funcionan: 52
+  Total de streams: 82
+  Funcionan: 53
   Fallan: 29
 ==================================================

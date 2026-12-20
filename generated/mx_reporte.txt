@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-19 19:15:35.813562
+  Fecha: 2026-12-20 19:32:26.355583
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -513,7 +513,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Gwz78jZ.png
 URL: https://pistream.ddns.net/hls/stream.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Golden (1080p)
 Categoría: 🇲🇽 México
@@ -549,6 +549,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/JMa7jws.png
 URL: http://200.57.28.141:8540/play/a0ln
 Estado: FALLA
+---
+Nombre: History (Mexico) (720p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png
+URL: https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Icrtv Colima (1080p)
 Categoría: 🇲🇽 México
@@ -618,7 +625,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Lobo TV (720p)
 Categoría: 🇲🇽 México
@@ -1288,7 +1295,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 183
-  Funcionan: 111
-  Fallan: 72
+  Total de streams: 184
+  Funcionan: 114
+  Fallan: 70
 ==================================================

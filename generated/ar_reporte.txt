@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - AR
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-20 19:32:26.350764
+  Fecha: 2026-12-21 22:43:34.806896
 ==================================================
 
 Nombre: 5tv (608p)
@@ -18,11 +18,11 @@ Logo: https://i.imgur.com/4hDCB1M.png
 URL: https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 Estado: FUNCIONA
 ---
-Nombre: A24 (1080p)
+Nombre: A24 (720p)
 Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
+User-Agent: Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 Logo: https://i.imgur.com/LnXQkIU.png
-URL: http://138.59.227.20:8000/play/a05u/index.m3u8
+URL: https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 Estado: FALLA
 ---
 Nombre: ABTV Bariloche
@@ -30,7 +30,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/l4TSfDr.png
 URL: https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Aire de Santa Fe (1080p)
 Categoría: 🇦🇷 Argentina
@@ -65,7 +65,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/xFgJawa.png
 URL: https://stream1.sersat.com/hls/argentinisima.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Azahares Radiovisual Multimedia (720p)
 Categoría: 🇦🇷 Argentina
@@ -163,7 +163,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/hgj3CaR.jpeg
 URL: https://edge.enhdtv.com/nexthd/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 3 Arroyito (1080p)
 Categoría: 🇦🇷 Argentina
@@ -296,7 +296,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png
 URL: https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 7 Salta (1080p)
 Categoría: 🇦🇷 Argentina
@@ -317,7 +317,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/G7TaQ1L.png
 URL: https://canal8mdq.unpocodeawita.workers.dev
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 8 San Juan (720p) [Not 24/7]
 Categoría: 🇦🇷 Argentina
@@ -541,7 +541,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0L9tW3Z.png
 URL: https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal TDC
 Categoría: 🇦🇷 Argentina
@@ -690,13 +690,6 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_te
 URL: http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Disney Channel Latin America PanregionalHD (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
-URL: http://138.59.227.20:8000/play/a06w/index.m3u8
-Estado: FALLA
----
 Nombre: Disney Channel Latin America South
 Categoría: 🇦🇷 Argentina
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -744,7 +737,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png
 URL: http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El Gourmet South (1080p)
 Categoría: 🇦🇷 Argentina
@@ -779,13 +772,6 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Vo6prbh.png
 URL: https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
-Estado: FUNCIONA
----
-Nombre: Encuentro (720p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/uBBZR1X.png
-URL: http://138.59.227.20:8000/play/a05s/index.m3u8
 Estado: FALLA
 ---
 Nombre: ESPN Premium HD
@@ -815,13 +801,6 @@ User-Agent: Predeterminado
 Logo: https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png
 URL: https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
 Estado: FUNCIONA
----
-Nombre: Fox Sports (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png
-URL: http://138.59.227.20:8000/play/a085/index.m3u8
-Estado: FALLA
 ---
 Nombre: Fox Sports HD
 Categoría: 🇦🇷 Argentina
@@ -884,7 +863,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sfd87LX.png
 URL: https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Metro TV (Argentina) (720p)
 Categoría: 🇦🇷 Argentina
@@ -940,7 +919,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/lJCIqYn.png
 URL: http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Norte TV (720p) [Not 24/7]
 Categoría: 🇦🇷 Argentina
@@ -948,13 +927,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/jTX2vp0.png
 URL: https://ntvcanal7.com.ar:81/dash/stream.mpd
 Estado: FUNCIONA
----
-Nombre: Pakapaka (1080p)
-Categoría: 🇦🇷 Argentina
-User-Agent: Predeterminado
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png
-URL: http://138.59.227.20:8000/play/a05t/index.m3u8
-Estado: FALLA
 ---
 Nombre: Panc TV (720p) [Not 24/7]
 Categoría: 🇦🇷 Argentina
@@ -1143,7 +1115,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
 URL: https://cdnbarinas.tvzamora.com/space/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Space Brazil (720p)
 Categoría: 🇦🇷 Argentina
@@ -1159,7 +1131,7 @@ Logo: https://i.imgur.com/ZcD0rUP.png
 URL: https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Telecinco (240p)
+Nombre: Telecinco (Argentina) (240p)
 Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ZDenyAE.png
@@ -1192,7 +1164,7 @@ Categoría: 🇦🇷 Argentina
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png
 URL: https://canal11saltatv.unpocodeawita.workers.dev
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Telefe Tucuman (1080p)
 Categoría: 🇦🇷 Argentina
@@ -1386,7 +1358,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 197
-  Funcionan: 145
-  Fallan: 52
+  Total de streams: 193
+  Funcionan: 143
+  Fallan: 50
 ==================================================

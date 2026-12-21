@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-20 19:32:26.357566
+  Fecha: 2026-12-21 22:43:34.814867
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -86,7 +86,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/rnzMR9R.png
 URL: https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: 7TV Malaga
 Categoría: 🇪🇸 España
@@ -256,6 +256,13 @@ Logo: https://i.imgur.com/GFjWtrV.png
 URL: https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 Estado: FALLA
 ---
+Nombre: AMC Break (540p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Anime Vision (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -345,7 +352,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
 URL: http://92.83.151.161:8808/play/a049/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bailen TV (720p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -359,14 +366,14 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://bcngospelchannel.com/wp-content/uploads/2025/09/bcn-gospel-channer-favicon.png
 URL: https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: BDN Badalona (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/ktasO33.png
 URL: https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Beteve (1080p)
 Categoría: 🇪🇸 España
@@ -382,12 +389,12 @@ Logo: https://i.imgur.com/OI7kQzs.png
 URL: https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: Boing (Spain)
+Nombre: Boing (Spain) (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/nUYuCAP.png
-URL: http://digisat.ddns.net:4022/udp/239.0.5.177:8208
-Estado: FALLA
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Bom Cine (576p)
 Categoría: 🇪🇸 España
@@ -417,6 +424,13 @@ Logo: https://i.imgur.com/3yeGDTP.png
 URL: https://cloudvideo.servers10.com:8081/8004/index.m3u8
 Estado: FALLA
 ---
+Nombre: Calle 13 Universal (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Canal 3 TV Biar (480p) [Not 24/7]
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -443,7 +457,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/t3O3O9M.png
 URL: https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 4 Tenerife
 Categoría: 🇪🇸 España
@@ -464,7 +478,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ojQ6wzX.png
 URL: https://ventdelnord.tv:8080/escala/directe.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 25 TV Barbastro (1080p)
 Categoría: 🇪🇸 España
@@ -725,6 +739,13 @@ Logo: https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png
 URL: https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Cuatro (576p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/NYLnABb.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Dejate de Historias TV
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -751,6 +772,20 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/AqGIoIt.png
 URL: https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
+Estado: FUNCIONA
+---
+Nombre: Divinity (720p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/o7fvEr6.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: DKISS (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: DMAX (Spain)
@@ -898,7 +933,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/Waf1SOq.png
 URL: https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: EWTN Espana (1080p)
 Categoría: 🇪🇸 España
@@ -1068,6 +1103,13 @@ Logo: https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_20
 URL: https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 Estado: FUNCIONA
 ---
+Nombre: La Sexta (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/aKV5voq.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Lancelot TV Lanzarote (404p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1087,7 +1129,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/xWY2568.png
 URL: https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Logos TV (Spain) (1080p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -1201,6 +1243,13 @@ Logo: https://m.media-amazon.com/images/I/21HEgSJn2gL.png
 URL: https://streaming013.gestec-video.com/hls/negociostv.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Neox (720p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Nickelodeon (Spain) HD (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1248,7 +1297,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/sOBMnby.png
 URL: https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Onda Madrid (720p)
 Categoría: 🇪🇸 España
@@ -1269,7 +1318,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/mNuv3OL.png
 URL: https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Pequeradio (1080p)
 Categoría: 🇪🇸 España
@@ -1297,7 +1346,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LQB6G3s.jpg
 URL: https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Popular TV Cantabria
 Categoría: 🇪🇸 España
@@ -1479,7 +1528,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/rrCJyza.png
 URL: https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Sal Television Cadiz
 Categoría: 🇪🇸 España
@@ -1516,6 +1565,13 @@ Logo: https://i.imgur.com/9y8VcBr.png
 URL: https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Star Channel (Spain) (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Storie Criminali
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
@@ -1529,6 +1585,13 @@ User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png
 URL: https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 Estado: FALLA
+---
+Nombre: Syfy (Spain) (406p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/4fMWhUE.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Tac12 Camp de Tarragona (1080p)
 Categoría: 🇪🇸 España
@@ -1592,6 +1655,13 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 Logo: https://i.imgur.com/x2HmBq1.png
 URL: https://tbilbo.dyndns.org/hls/stream.m3u8
 Estado: FALLA
+---
+Nombre: Telecinco (Spain) (1080p)
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Telecinco.svg/500px-Telecinco.svg.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Teledeporte (720p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -1773,14 +1843,14 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/i6EnVZa.png
 URL: https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV L'Hospitalet (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png
 URL: https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Sabadell-Valles (1080p)
 Categoría: 🇪🇸 España
@@ -1997,26 +2067,26 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Ty7GkoN.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: XPTV2 (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/74Z8ATB.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: XPTV US (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1m7kDmc.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 
 ==================================================
   RESUMEN
-  Total de streams: 287
-  Funcionan: 198
-  Fallan: 89
+  Total de streams: 297
+  Funcionan: 210
+  Fallan: 87
 ==================================================

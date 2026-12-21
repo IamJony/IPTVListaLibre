@@ -2,7 +2,7 @@
   REPORTE DE CANALES DE CINE
   Fuente: world_ip_tv
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-20 19:32:26.358837
+  Fecha: 2026-12-21 22:43:34.816365
 ==================================================
 
 Nombre: AMC Latin America (1080p)
@@ -59,7 +59,7 @@ Categoría: 🎬 Cine
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
 URL: http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Studio Universal Latin America (1080p)
 Categoría: 🎬 Cine
@@ -73,7 +73,7 @@ Categoría: 🎬 Cine
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
 URL: https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Studio Universal Latin America Brazil (720p)
 Categoría: 🎬 Cine
@@ -87,7 +87,7 @@ Categoría: 🎬 Cine
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
 URL: https://cdnbarinas.tvzamora.com/space/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Star Channel (Chile) (720p)
 Categoría: 🎬 Cine
@@ -138,6 +138,13 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.sv
 URL: http://45.171.64.30:6060/play/a03i/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: Star Channel (Spain) (1080p)
+Categoría: 🎬 Cine
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Space Science Now (1080p) [Geo-blocked]
 Categoría: 🎬 Cine
 User-Agent: Predeterminado
@@ -148,7 +155,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 20
-  Funcionan: 20
-  Fallan: 0
+  Total de streams: 21
+  Funcionan: 18
+  Fallan: 3
 ==================================================

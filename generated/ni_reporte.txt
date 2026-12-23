@@ -1,43 +1,15 @@
 ==================================================
   REPORTE DE CANALES IPTV - NI
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-22 21:00:19.640841
+  Fecha: 2026-12-23 20:52:33.764985
 ==================================================
 
-Nombre: TN8 (1080p)
+Nombre: Canal 6 (Nicaragua) (480p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
-Logo: https://i.imgur.com/m0Zdxiz.png
-URL: https://streamingcws30.com/tn8/videotn8/playlist.m3u8
-Estado: FUNCIONA
----
-Nombre: WTV Canal 20 (1080p)
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/nb81xeU.png
-URL: https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8
+Logo: https://i.imgur.com/6BWAZdq.png
+URL: http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
 Estado: FALLA
----
-Nombre: Olam Metro TV (720p)
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/dDZnyUA.jpeg
-URL: https://netzerstreaming.com:4433/hls/olammetro/index.m3u8
-Estado: FUNCIONA
----
-Nombre: Viva Nicaragua Canal 13 (720p)
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/9q7Ajz4.png
-URL: https://cdn.vivamediosni.com/viva_720p/index.m3u8
-Estado: FALLA
----
-Nombre: Canal 10 (480p)
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/ztp781b.png
-URL: https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
-Estado: FUNCIONA
 ---
 Nombre: Canal 7 Boaco (1080p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
@@ -46,6 +18,13 @@ Logo: https://i.imgur.com/chXNX9k.jpeg
 URL: https://cdn.amixtv.com/c7boaco/index.m3u8
 Estado: FALLA
 ---
+Nombre: Canal 10 (Nicaragua) (480p)
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/ztp781b.png
+URL: https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
+Estado: FUNCIONA
+---
 Nombre: Canal 15 (1080p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
@@ -53,18 +32,18 @@ Logo: https://i.imgur.com/DGBMuEs.png
 URL: https://cootv.cootel.com.ni:8095/Canal15_CooTel/playlist.m3u8
 Estado: FALLA
 ---
-Nombre: CDNN 23 (1080p) [Not 24/7]
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/7CNzlB6.png
-URL: https://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
-Estado: FALLA
----
 Nombre: Canal Cvision (720p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/WUq3NlG.png
 URL: https://stream.cvision.live/cvision_stream.m3u8
+Estado: FALLA
+---
+Nombre: CDNN 23 (1080p) [Not 24/7]
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/7CNzlB6.png
+URL: https://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
 Estado: FALLA
 ---
 Nombre: Escuchame Radio TV (720p) [Not 24/7]
@@ -95,12 +74,26 @@ Logo: https://i.imgur.com/zgUPYdv.png
 URL: https://altair.hostingnica.net/hls/mtv_stream/index.m3u8
 Estado: FALLA
 ---
+Nombre: Olam Metro TV (720p)
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/dDZnyUA.jpeg
+URL: https://netzerstreaming.com:4433/hls/olammetro/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Radio Vision de Dios Stereo (720p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ckY8DRW.jpg
 URL: https://live.tvcontrolcp.com:1936/8286/8286/playlist.m3u8
 Estado: FALLA
+---
+Nombre: TN8 (1080p)
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/m0Zdxiz.png
+URL: https://streamingcws30.com/tn8/videotn8/playlist.m3u8
+Estado: FUNCIONA
 ---
 Nombre: TV 45 (720p) [Not 24/7]
 Categoría: 🇳🇮 Nicaragua
@@ -116,18 +109,11 @@ Logo: https://i.imgur.com/FNk6rdz.png
 URL: https://hdbox.chunklistv.com/live?stream=tvone
 Estado: FUNCIONA
 ---
-Nombre: Vos TV (720p) [Not 24/7]
+Nombre: Viva Nicaragua Canal 13 (720p)
 Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
-Logo: https://i.imgur.com/Lbi87xv.png
-URL: http://ott.streann.com:8080/loadbalancer/services/public/channels/59e60c4997381ef50d15c041/playlist.m3u8
-Estado: FALLA
----
-Nombre: Canal 6 (480p) [Not 24/7]
-Categoría: 🇳🇮 Nicaragua
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/6BWAZdq.png
-URL: http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
+Logo: https://i.imgur.com/9q7Ajz4.png
+URL: https://cdn.vivamediosni.com/viva_720p/index.m3u8
 Estado: FALLA
 ---
 Nombre: Viva TV [Not 24/7]
@@ -135,6 +121,20 @@ Categoría: 🇳🇮 Nicaragua
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/n0buXRa.jpeg
 URL: https://cdn.amixtv.com/vivatv/index.m3u8
+Estado: FALLA
+---
+Nombre: Vos TV (Nicaragua) (720p) [Not 24/7]
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/Lbi87xv.png
+URL: http://ott.streann.com:8080/loadbalancer/services/public/channels/59e60c4997381ef50d15c041/playlist.m3u8
+Estado: FALLA
+---
+Nombre: WTV Canal 20 (1080p)
+Categoría: 🇳🇮 Nicaragua
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/nb81xeU.png
+URL: https://cootv.cootel.com.ni:8095/Canal40_WTV/playlist.m3u8
 Estado: FALLA
 ---
 

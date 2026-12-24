@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-23 20:52:33.764298
+  Fecha: 2026-12-24 20:49:18.420689
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -142,7 +142,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ntK4D64.png
 URL: https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bandamax (1080p)
 Categoría: 🇲🇽 México
@@ -352,14 +352,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/SOLGQxQ.jpg
 URL: http://45.171.64.30:6060/play/a039/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Claro Sports (1080p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/n0kd17r.png
 URL: http://45.171.64.30:6060/play/a00w/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Conecta TV (720p)
 Categoría: 🇲🇽 México
@@ -415,14 +415,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GiDD8xG.jpg
 URL: https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El Chavo TV (720p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://gia.tv/streams/pptv/211465.png
 URL: https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El Sonorense (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -457,21 +457,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 URL: http://186.33.57.100:8000/play/a1t9/index.m3u8
-Estado: FUNCIONA
----
-Nombre: FOX Central (1080p)
-Categoría: 🇲🇽 México
-User-Agent: Predeterminado
-Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-URL: http://181.78.106.127:5000/play/a009/index.m3u8
-Estado: FUNCIONA
----
-Nombre: FOX Central ElSalvador (1080p)
-Categoría: 🇲🇽 México
-User-Agent: Predeterminado
-Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-URL: http://186.33.57.100:8000/play/a2po/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: FOX Central Guatemala (1080p)
 Categoría: 🇲🇽 México
@@ -493,6 +479,13 @@ User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
 URL: http://186.33.57.100:8000/play/a2oo/index.m3u8
 Estado: FUNCIONA
+---
+Nombre: FX (Mexico) (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
+URL: http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
+Estado: FALLA
 ---
 Nombre: GikTVMX (720p)
 Categoría: 🇲🇽 México
@@ -611,7 +604,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Lobo TV (720p)
 Categoría: 🇲🇽 México
@@ -1274,7 +1267,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 181
-  Funcionan: 113
-  Fallan: 68
+  Total de streams: 180
+  Funcionan: 106
+  Fallan: 74
 ==================================================

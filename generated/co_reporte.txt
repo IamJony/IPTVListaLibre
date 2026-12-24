@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CO
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-23 20:52:33.760196
+  Fecha: 2026-12-24 20:49:18.200798
 ==================================================
 
 Nombre: ANC Television (720p)
@@ -149,7 +149,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cNv1MPs.jpeg
 URL: https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal Cine Dios
 Categoría: 🇨🇴 Colombia
@@ -296,7 +296,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/vrSFUwv.png
 URL: http://45.171.64.30:6060/play/a010
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: CMB Television (1080p)
 Categoría: 🇨🇴 Colombia
@@ -374,13 +374,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/xG2apUG.jpeg
 URL: http://181.78.21.38:8000/play/a040/index.m3u8
 Estado: FUNCIONA
----
-Nombre: Enlace Television (1080p)
-Categoría: 🇨🇴 Colombia
-User-Agent: Predeterminado
-Logo: https://cdn.colombia.com/canales/enlace-television-3301.jpg
-URL: http://181.78.12.119:16123/play/ch33/index.m3u8
-Estado: FALLA
 ---
 Nombre: Eureka (1080p) [Geo-blocked]
 Categoría: 🇨🇴 Colombia
@@ -555,7 +548,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QI3b4HI.png
 URL: https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Panche Television
 Categoría: 🇨🇴 Colombia
@@ -598,13 +591,6 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/qWNSxq8.png
 URL: http://190.60.41.52:25000/play/a03f/index.m3u8
 Estado: FUNCIONA
----
-Nombre: Ranchenato TV (1080p)
-Categoría: 🇨🇴 Colombia
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/TCv5NqN.png
-URL: http://181.78.12.119:16123/play/ch15/index.m3u8
-Estado: FALLA
 ---
 Nombre: RCN HD2 (1080p)
 Categoría: 🇨🇴 Colombia
@@ -674,7 +660,7 @@ Categoría: 🇨🇴 Colombia
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/DCBjzd6.png
 URL: https://server.asilivehd.com/live/canal4tv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Senal Colombia (1080p)
 Categoría: 🇨🇴 Colombia
@@ -945,7 +931,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 134
-  Funcionan: 111
-  Fallan: 23
+  Total de streams: 132
+  Funcionan: 107
+  Fallan: 25
 ==================================================

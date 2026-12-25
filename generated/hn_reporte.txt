@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - HN
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-24 20:49:18.420405
+  Fecha: 2026-12-25 20:48:52.446588
 ==================================================
 
 Nombre: Alfa & Omega Vision (480p) [Not 24/7]
@@ -65,6 +65,13 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png
 URL: https://amixtv.com:8081/talangavision/index.m3u8
+Estado: FUNCIONA
+---
+Nombre: Canal 8 (Honduras) (720p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/5wGLpef.png
+URL: https://streaming.onnethn.com/TNH/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Canal 11 (Honduras) (1080p) [Not 24/7]
@@ -144,6 +151,13 @@ Logo: https://i.ibb.co/mb8F7R1/Db52f621d30793337de1cdcfc4f02be1.png
 URL: https://tv.webmedialive.com/unciontv/live/playlist.m3u8
 Estado: FALLA
 ---
+Nombre: DTV (Honduras) (720p)
+Categoría: 🇭🇳 Honduras
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/UpsLEAV.png
+URL: https://streaming.onnethn.com/DTV/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: Ebenezer TV (1080p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
@@ -184,7 +198,7 @@ Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cteBdAJ.jpg
 URL: https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: HCH (1080p)
 Categoría: 🇭🇳 Honduras
@@ -508,12 +522,12 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025
 URL: http://186.33.57.100:8000/play/a2r7/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: TSi
+Nombre: TSi (720p)
 Categoría: 🇭🇳 Honduras
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/GEyxDnf.png
-URL: http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
-Estado: FALLA
+URL: https://streaming.onnethn.com/TSI/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: TV Centro 27.2 HD (720p)
 Categoría: 🇭🇳 Honduras
@@ -581,7 +595,7 @@ Estado: FALLA
 
 ==================================================
   RESUMEN
-  Total de streams: 82
-  Funcionan: 51
+  Total de streams: 84
+  Funcionan: 53
   Fallan: 31
 ==================================================

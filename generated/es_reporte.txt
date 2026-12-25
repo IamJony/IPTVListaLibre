@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-24 20:49:18.508503
+  Fecha: 2026-12-25 20:48:52.451141
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -1012,11 +1012,11 @@ Logo: https://i.imgur.com/VUy8xIG.png
 URL: https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Historia HD (1080p)
+Nombre: Historia HD (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VUy8xIG.png
-URL: https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
+URL: http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Historia Y Vida (720p)
@@ -1843,7 +1843,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png
 URL: https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TV Sabadell-Valles (1080p)
 Categoría: 🇪🇸 España
@@ -2074,14 +2074,14 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Ty7GkoN.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: XPTV2 (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/74Z8ATB.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: XPTV US (720p)
 Categoría: 🇪🇸 España
@@ -2101,6 +2101,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 299
-  Funcionan: 222
-  Fallan: 77
+  Funcionan: 225
+  Fallan: 74
 ==================================================

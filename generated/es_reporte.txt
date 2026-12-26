@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-25 20:48:52.451141
+  Fecha: 2026-12-26 19:39:05.013819
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -43,7 +43,7 @@ Nombre: 3CatInfo (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png
-URL: https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+URL: https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 Estado: FUNCIONA
 ---
 Nombre: 7TV
@@ -263,7 +263,7 @@ Logo: https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.sv
 URL: http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 Estado: FUNCIONA
 ---
-Nombre: AMC Living
+Nombre: AMC Living (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/VRP6BnZ/AMC-Living.png
@@ -841,7 +841,7 @@ Nombre: El Toro TV (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png
-URL: https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+URL: https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Elche 7 TV (576p)
@@ -968,7 +968,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/s59AaqG.png
 URL: http://200.59.191.177:8000/play/a0p7/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Galicia TV Europa (720p)
 Categoría: 🇪🇸 España
@@ -1058,7 +1058,7 @@ Nombre: La 1 (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/MxJNPHsn/La-1.png
-URL: https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+URL: https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]
 Estado: FUNCIONA
 ---
 Nombre: La 1 Canarias (720p) [Geo-blocked]
@@ -1219,7 +1219,7 @@ Nombre: Mirame TV (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LK4pLgT.png
-URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1
+URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696
 Estado: FUNCIONA
 ---
 Nombre: MIXIA TV (720p)
@@ -1254,7 +1254,7 @@ Nombre: Negocios TV (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://m.media-amazon.com/images/I/21HEgSJn2gL.png
-URL: https://streaming013.gestec-video.com/hls/negociostv.m3u8
+URL: https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Neox (720p)
@@ -1297,7 +1297,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/qEJsVal.png
 URL: https://zuzenean.oizmendi.eus/hls/z.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Olympic Channel (1080p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -1530,7 +1530,7 @@ Logo: https://i.imgur.com/rbJrmPw.png
 URL: https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 Estado: FALLA
 ---
-Nombre: Somos
+Nombre: Somos (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/xAyOKCB.png
@@ -1563,7 +1563,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
 URL: http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Storie Criminali
 Categoría: 🇪🇸 España
@@ -1747,7 +1747,7 @@ Logo: https://i.imgur.com/oLnrf0d.png
 URL: https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8
 Estado: FALLA
 ---
-Nombre: Tenerife Plus TV
+Nombre: Tenerife Plus TV (1080p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://www.tenerifeplus.tv/assets/logo/tfplus.svg
@@ -2020,7 +2020,7 @@ Logo: https://i.imgur.com/6sUkVOd.png
 URL: https://ventdelnord.tv:8080/hls/directe.m3u8
 Estado: FUNCIONA
 ---
-Nombre: VinTV
+Nombre: VinTV (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Logo_de_VinTV.png/960px-Logo_de_VinTV.png
@@ -2055,7 +2055,7 @@ Logo: https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_174
 URL: https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 Estado: FUNCIONA
 ---
-Nombre: Warner TV (Spain)
+Nombre: Warner TV (Spain) (720p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QtGQR0c.png
@@ -2074,7 +2074,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Ty7GkoN.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: XPTV2 (720p)
 Categoría: 🇪🇸 España
@@ -2101,6 +2101,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 299
-  Funcionan: 225
-  Fallan: 74
+  Funcionan: 221
+  Fallan: 78
 ==================================================

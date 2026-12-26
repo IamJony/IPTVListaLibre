@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - VE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-25 20:48:52.452756
+  Fecha: 2026-12-26 19:39:05.015016
 ==================================================
 
 Nombre: 123TV (480p)
@@ -9,7 +9,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/xXGeZms.png
 URL: http://200.59.191.177:8000/play/a0lb/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: AbejalesTV (720p)
 Categoría: 🇻🇪 Venezuela
@@ -85,8 +85,8 @@ Nombre: Canal C del Zulia (1080p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ew44KOZ.png
-URL: https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
-Estado: FALLA
+URL: https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Canal Diplomatico
 Categoría: 🇻🇪 Venezuela
@@ -107,14 +107,14 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LBI2la0.png
 URL: https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Colombeia (576p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png
 URL: http://200.59.191.177:8000/play/a0la/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Conexion TV (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -282,7 +282,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU
 URL: https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Oasis Television (720p) [Not 24/7]
 Categoría: 🇻🇪 Venezuela
@@ -345,7 +345,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/AJIN8Dc.png
 URL: http://200.59.191.177:8000/play/a0lf/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Siembra TV (Venezuela) (720p) [Not 24/7]
 Categoría: 🇻🇪 Venezuela
@@ -436,7 +436,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/P50VjRX.png
 URL: https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Televen (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -471,7 +471,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG
 URL: https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Tu TV (720p)
 Categoría: 🇻🇪 Venezuela
@@ -499,7 +499,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/yaEyv29.png
 URL: http://200.59.191.177:8000/play/a0le/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TV Oasis Monay (1080i)
 Categoría: 🇻🇪 Venezuela
@@ -583,7 +583,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/FeRTDqz.png
 URL: http://200.59.191.177:8000/play/a0l5/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Vepaco TV (480p)
 Categoría: 🇻🇪 Venezuela
@@ -597,7 +597,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/VEYhkDq.png
 URL: http://200.59.191.177:8000/play/a0l6/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Wata Vision (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -610,6 +610,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 86
-  Funcionan: 60
-  Fallan: 26
+  Funcionan: 53
+  Fallan: 33
 ==================================================

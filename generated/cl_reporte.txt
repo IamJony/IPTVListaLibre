@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - CL
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-26 19:39:05.007416
+  Fecha: 2026-12-27 19:58:22.859476
 ==================================================
 
 Nombre: 13C (1080p)
@@ -205,7 +205,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png
 URL: http://15.204.246.24:8080/Canal13HD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 30 Loncomilla (720p)
 Categoría: 🇨🇱 Chile
@@ -275,7 +275,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/PRijvR0.png
 URL: http://15.204.246.24:8080/CHVHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Chiloe Red 25 (720p)
 Categoría: 🇨🇱 Chile
@@ -366,7 +366,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/eu8hDDc.png
 URL: https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Docevision (720p)
 Categoría: 🇨🇱 Chile
@@ -394,7 +394,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/2KqGHvA.png
 URL: https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: El Pinguino TV (720p)
 Categoría: 🇨🇱 Chile
@@ -800,7 +800,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/4exfvPt.png
 URL: https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Primitivos TV (720p)
 Categoría: 🇨🇱 Chile
@@ -940,7 +940,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ZzUc6je.png
 URL: https://tv.arkeo.cl:1936/radiorancagua/radiorancagua/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Ritmo FM (1080p) [Not 24/7]
 Categoría: 🇨🇱 Chile
@@ -1073,7 +1073,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/oYQoWAB.png
 URL: https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Sextavision (1080p)
 Categoría: 🇨🇱 Chile
@@ -1215,12 +1215,12 @@ Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premiu
 URL: http://181.78.79.131:8000/play/a0q9
 Estado: FUNCIONA
 ---
-Nombre: TNT Sports Premium HD
+Nombre: TNT Sports Premium HD (1080p)
 Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
-URL: https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
-Estado: FALLA
+URL: https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Turf Movil (720p)
 Categoría: 🇨🇱 Chile
@@ -1297,7 +1297,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/3FKZHL4.png
 URL: http://15.204.246.24:8080/TVNHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: TVO San Vicente (720p)
 Categoría: 🇨🇱 Chile
@@ -1381,7 +1381,7 @@ Categoría: 🇨🇱 Chile
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/zdv4IF8.png
 URL: https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Via X (576p)
 Categoría: 🇨🇱 Chile
@@ -1436,6 +1436,6 @@ Estado: FALLA
 ==================================================
   RESUMEN
   Total de streams: 204
-  Funcionan: 169
-  Fallan: 35
+  Funcionan: 175
+  Fallan: 29
 ==================================================

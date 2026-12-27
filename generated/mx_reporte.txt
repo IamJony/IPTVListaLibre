@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-26 19:39:05.011509
+  Fecha: 2026-12-27 19:58:22.864326
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -23,7 +23,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/dhiNIng.png
 URL: https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: ADN 40 (720p)
 Categoría: 🇲🇽 México
@@ -51,20 +51,13 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/1sAgSME.png
 URL: https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Asi Sucede Guanajuato (720p) [Not 24/7]
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/6W7HUtG.png
 URL: https://stream.oursnetworktv.com/latin/encoder13/playlist.m3u8
-Estado: FALLA
----
-Nombre: AyM Sports (1080p)
-Categoría: 🇲🇽 México
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/yu3Bpbd.png
-URL: http://168.196.127.137:6001/play/a06v/index.m3u8
 Estado: FALLA
 ---
 Nombre: Az Cinema (1080p)
@@ -142,7 +135,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ntK4D64.png
 URL: https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bandamax (1080p)
 Categoría: 🇲🇽 México
@@ -344,7 +337,7 @@ Nombre: CineLatino (720p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/2V0R0xT.png
-URL: http://168.196.127.137:6001/play/a08o/index.m3u8
+URL: http://200.115.120.1:8000/play/ca129/index.m3u8
 Estado: FALLA
 ---
 Nombre: Claro Cinema (1080p)
@@ -422,7 +415,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://gia.tv/streams/pptv/211465.png
 URL: https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: El Sonorense (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -485,7 +478,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
 URL: http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: GikTVMX (720p)
 Categoría: 🇲🇽 México
@@ -604,7 +597,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/g5ShxZ7.png
 URL: http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Lobo TV (720p)
 Categoría: 🇲🇽 México
@@ -620,12 +613,12 @@ Logo: https://i.imgur.com/GylOPxE.png
 URL: https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 Estado: FUNCIONA
 ---
-Nombre: MC (1080p)
+Nombre: MC (720p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/TAjbaml.png
-URL: http://168.196.127.137:6001/play/a070/index.m3u8
-Estado: FALLA
+URL: http://45.5.118.152:8000/play/a03r/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Mexiquense TV (720p)
 Categoría: 🇲🇽 México
@@ -702,13 +695,6 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/4IGzNdq.png
 URL: https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
-Estado: FALLA
----
-Nombre: MultiPremier (1080p)
-Categoría: 🇲🇽 México
-User-Agent: Predeterminado
-Logo: https://i.imgur.com/H3PzGZW.png
-URL: http://168.196.127.137:6001/play/a08n/index.m3u8
 Estado: FALLA
 ---
 Nombre: MVS TV [Geo-blocked]
@@ -1241,7 +1227,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/dw6puHC.png
 URL: https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: XHUNES-TDT (720p)
 Categoría: 🇲🇽 México
@@ -1267,7 +1253,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 180
-  Funcionan: 106
+  Total de streams: 178
+  Funcionan: 104
   Fallan: 74
 ==================================================

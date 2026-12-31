@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-31 00:04:00.052032
+  Fecha: 2026-12-31 21:30:17.509492
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -443,7 +443,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ILfXDRs.png
 URL: https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal 10 Emporda (360p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -954,7 +954,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/a9hgTmM.png
 URL: https://secure3.todostreaming.es/live/imastv-livestream.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Interalmeria TV (1080p)
 Categoría: 🇪🇸 España
@@ -1325,7 +1325,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/cdpbkSo.png
 URL: https://eu1.servers10.com:8081/8116/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Radio Television Marbella (720p)
 Categoría: 🇪🇸 España
@@ -1437,7 +1437,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/66177d18c8311c0008d077d0/colorLogoPNG.png
 URL: https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: SX3 (1080p) [Geo-blocked]
 Categoría: 🇪🇸 España
@@ -1719,11 +1719,11 @@ Logo: https://i.ibb.co/RpKLCMvp/tve.png
 URL: https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 Estado: FUNCIONA
 ---
-Nombre: TVE Internacional Asia-Oceania (576p) [Geo-blocked]
+Nombre: TVE Internacional Asia-Oceania (576p)
 Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/RpKLCMvp/tve.png
-URL: https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8
+URL: http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq0ljLQuLaqTKdgvofK6hc4ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001275&contentid=ch00000000000000001275&videoid=ch00000090990000001112&recommendtype=0&userid=1405270067404&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=O5OYCFP87ZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 Estado: FUNCIONA
 ---
 Nombre: TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]
@@ -1829,7 +1829,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png
 URL: https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: TVReus (720p) [Not 24/7]
 Categoría: 🇪🇸 España
@@ -1892,7 +1892,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://images.pluto.tv/channels/680291e38e1ff89c2427aefd/colorLogoPNG_1749650211442.png
 URL: https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Xaloa Telebista (1080p)
 Categoría: 🇪🇸 España
@@ -1913,7 +1913,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/74Z8ATB.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: XPTV US (720p)
 Categoría: 🇪🇸 España
@@ -1926,6 +1926,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 274
-  Funcionan: 197
-  Fallan: 77
+  Funcionan: 194
+  Fallan: 80
 ==================================================

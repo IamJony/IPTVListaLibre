@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - MX
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-29 21:54:49.564369
+  Fecha: 2026-12-31 00:04:00.048792
 ==================================================
 
 Nombre: 8NTV (1080p)
@@ -66,6 +66,13 @@ User-Agent: Predeterminado
 Logo: https://i.imgur.com/B5UN7C8.png
 URL: http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 Estado: FALLA
+---
+Nombre: Az Clic (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://i.imgur.com/ClqIQ4M.png
+URL: http://45.130.161.15:8000/play/a02s/index.m3u8
+Estado: FUNCIONA
 ---
 Nombre: Az Corazon (720p)
 Categoría: 🇲🇽 México
@@ -135,7 +142,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/ntK4D64.png
 URL: https://video2.getstreamhosting.com:19360/8092/8092.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Bandamax (1080p)
 Categoría: 🇲🇽 México
@@ -163,7 +170,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/IDvpRNI.png
 URL: https://s5.mexside.net:1936/medios/medios/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Canal 5 (Mexico) (1080p)
 Categoría: 🇲🇽 México
@@ -459,6 +466,13 @@ Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/
 URL: http://186.33.57.100:8000/play/a1t9/index.m3u8
 Estado: FUNCIONA
 ---
+Nombre: FOX Central (1080p)
+Categoría: 🇲🇽 México
+User-Agent: Predeterminado
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail
+URL: http://45.130.161.15:8000/play/a039/index.m3u8
+Estado: FUNCIONA
+---
 Nombre: FOX Central Guatemala (1080p)
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
@@ -723,7 +737,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png
 URL: http://138.121.15.230:9002/NAT-GEO/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Nayarit Comunica (1080p)
 Categoría: 🇲🇽 México
@@ -828,14 +842,14 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/123P7dV.png
 URL: https://webprod.sipse.com.mx:8080/show/merida.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: SIPSE TVCUN 8.1 (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/uiTgClU.png
 URL: https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Sistema Michoacano de TV (1080p) [Not 24/7]
 Categoría: 🇲🇽 México
@@ -961,7 +975,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Rvm38Mu.png
 URL: http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Transmedia Television Morelia (614p) [Geo-blocked]
 Categoría: 🇲🇽 México
@@ -1171,7 +1185,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png
 URL: http://138.121.15.230:9002/UNIVISION/index.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: VB Media TV (1080p)
 Categoría: 🇲🇽 México
@@ -1248,7 +1262,7 @@ Categoría: 🇲🇽 México
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/RxhABeK.png
 URL: https://5f2c1b0d880e5.streamlock.net/zacatecas/videozacatecas/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: ZAZ (1080p)
 Categoría: 🇲🇽 México
@@ -1260,7 +1274,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 179
-  Funcionan: 109
-  Fallan: 70
+  Total de streams: 181
+  Funcionan: 105
+  Fallan: 76
 ==================================================

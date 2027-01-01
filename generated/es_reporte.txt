@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - ES
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-31 21:30:17.509492
+  Fecha: 2027-01-01 21:48:27.104331
 ==================================================
 
 Nombre: 3Cat Cameres del temps (1080p)
@@ -499,7 +499,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/0WrKIxm.png
 URL: https://secure5.todostreaming.es/live/division-alm.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Canal Extremadura (1080p)
 Categoría: 🇪🇸 España
@@ -1108,7 +1108,7 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/FTGbu8A.png
 URL: https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Mijas 3.40TV (720p)
 Categoría: 🇪🇸 España
@@ -1248,7 +1248,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/LQB6G3s.jpg
 URL: https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Popular TV Cantabria
 Categoría: 🇪🇸 España
@@ -1395,6 +1395,41 @@ Categoría: 🇪🇸 España
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 Logo: https://i.imgur.com/rrCJyza.png
 URL: https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: RTVE Cocina (1080p) [Geo-blocked]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaycocina_nac.png
+URL: https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: RTVE La Moderna (1080p) [Geo-blocked]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES33000036Q_20260901T054134SQUARE.png
+URL: https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: RTVE La Promesa (1080p) [Geo-blocked]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaypromesa_nac.png
+URL: https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: RTVE Saber y Ganar (1080p) [Geo-blocked]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3300004P0_20250819T033238SQUARE.png
+URL: https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
+Estado: FUNCIONA
+---
+Nombre: RTVE Somos Cine (1080p) [Geo-blocked]
+Categoría: 🇪🇸 España
+User-Agent: Predeterminado
+Logo: https://css.rtve.es/css/rtve.directos/logos_cadenas/fast-rtveplaysomoscine_nac.png
+URL: https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
 Estado: FUNCIONA
 ---
 Nombre: Sal Television Cadiz
@@ -1906,7 +1941,7 @@ Categoría: 🇪🇸 España
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/Ty7GkoN.png
 URL: https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: XPTV2 (720p)
 Categoría: 🇪🇸 España
@@ -1925,7 +1960,7 @@ Estado: FUNCIONA
 
 ==================================================
   RESUMEN
-  Total de streams: 274
-  Funcionan: 194
+  Total de streams: 279
+  Funcionan: 199
   Fallan: 80
 ==================================================

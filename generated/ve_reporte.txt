@@ -1,7 +1,7 @@
 ==================================================
   REPORTE DE CANALES IPTV - VE
   Generado por IamJony (https://github.com/IamJony)
-  Fecha: 2026-12-31 21:30:17.511008
+  Fecha: 2027-01-01 21:48:27.105759
 ==================================================
 
 Nombre: 123TV (480p)
@@ -16,7 +16,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800
 URL: https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Aguacate TV (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -198,7 +198,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/HyXYR2o.png
 URL: http://186.33.57.100:8000/play/a25t/index.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: KandelaTV (480p)
 Categoría: 🇻🇪 Venezuela
@@ -401,7 +401,7 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/QtRNfaj.png
 URL: https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-Estado: FALLA
+Estado: FUNCIONA
 ---
 Nombre: Teleguarico (1280p)
 Categoría: 🇻🇪 Venezuela
@@ -422,14 +422,14 @@ Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/P50VjRX.png
 URL: https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telesur English HD (1080p)
 Categoría: 🇻🇪 Venezuela
 User-Agent: Predeterminado
 Logo: https://i.imgur.com/P50VjRX.png
 URL: https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
-Estado: FUNCIONA
+Estado: FALLA
 ---
 Nombre: Telesur HD (1080p)
 Categoría: 🇻🇪 Venezuela
@@ -610,6 +610,6 @@ Estado: FUNCIONA
 ==================================================
   RESUMEN
   Total de streams: 86
-  Funcionan: 61
-  Fallan: 25
+  Funcionan: 62
+  Fallan: 24
 ==================================================

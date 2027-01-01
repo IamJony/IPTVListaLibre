@@ -1,13 +1,16 @@
 #EXTM3U
 # REPORTE DE CANALES IPTV - NI
 # Generada por IamJony (https://github.com/IamJony)
-# Fecha: 2026-12-31 21:30:17.507159
+# Fecha: 2027-01-01 21:48:27.102206
 
 #EXTINF:-1 tvg-id="Canal4.ni@SD" tvg-logo="https://i.imgur.com/nhgtZdt.png" group-title="🇳🇮 Nicaragua",Canal 4 (Nicaragua)
 http://45.130.161.15:8000/play/a041/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal10.ni@SD" tvg-logo="https://i.imgur.com/ztp781b.png" group-title="🇳🇮 Nicaragua",Canal 10 (Nicaragua) (480p)
 https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8
+
+#EXTINF:-1 tvg-id="CanalCvision.ni@SD" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="🇳🇮 Nicaragua",Canal Cvision (720p) [Not 24/7]
+https://stream.cvision.live/cvision_stream.m3u8
 
 #EXTINF:-1 tvg-id="EscuchameRadioTV.ni@SD" tvg-logo="https://i.imgur.com/gt6UvG8.png" group-title="🇳🇮 Nicaragua",Escuchame Radio TV (720p) [Not 24/7]
 https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
